@@ -6,6 +6,11 @@ struct Position{
     int x;
     int y;
 };
+
+bool operator==(Position const& a, Position const& b) {
+    return a.x == b.x && a.y == b.y;
+};
+
 Position newPos(int x, int y){
     Position pos;
     pos.x = x;
@@ -40,24 +45,52 @@ Snake initSnake(int tailleX, int tailleY, int size){
     return snake;
 }
 
-bool checkMove(Snake& snake){                                           //fix  
+bool checkMove(Position pos){                                           //fix  
+    return true;
+}
+
+bool checkBody(std::vector<Position> body, Position pos){
+    for (int i = 0; i < body.size(); i++){
+        if (pos == body[i])                             
+            return false;
+    }
     return true;
 }
 
 bool moveSnake(Snake& snake){
-    if (checkMove(snake)){
-
+    Position next = snake.body[0];
+    switch (snake.direction){
+        case LEFT:
+            next.x -=1;
+            break;
+        case RIGHT:
+            next.x +=1;
+            break;
+        case DOWN:
+            next.y -=1;
+            break;
+        default:
+            next.y +=1;
     }
+
+    if (checkMove(next) && checkBody(snake.body, next)){
+        snake.body.insert(snake.body.begin(),next);
+        snake.body.pop_back();
+        return true;
+    }
+    return false;
+}
+
+void direcChange(Snake& s, Direction direc){
+    if (s.direction == direc %2)
+        return;
+    s.direction = direc;
 }
 
 int main(){
     Snake s = initSnake(40,40,5);
+    moveSnake(s);
     return 0;
 }
 
-/*Vous devez réaliser une fonction qui initialise le serpent avec une position de départ et une taille initiale. Vous devez également réaliser les fonctions nécessaires pour :
-
-    Déplacer le serpent d'une case
-    Vérifier si le serpent se heurte à lui-même
-    Changer la direction du serpent
-*/
+//checker les  focntions fixe limite board et utiliser .hpp pour position
