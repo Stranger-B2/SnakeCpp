@@ -1,40 +1,9 @@
-#include <iostream>
-#include <vector>
-//#include <cstdlib>
+#include "Snake.hpp"
 
-struct Position{
-    int x;
-    int y;
-};
-
-bool operator==(Position const& a, Position const& b) {
-    return a.x == b.x && a.y == b.y;
-};
-
-Position newPos(int x, int y){
-    Position pos;
-    pos.x = x;
-    pos.y = y;
-    return pos;
-}
-
-enum Direction{
-    LEFT,
-    UP,
-    RIGHT,
-    DOWN
-};
-
-struct Snake{
-    std::vector<Position> body;
-    Direction direction;
-    int score;
-};
-
-Snake initSnake(int tailleX, int tailleY, int size){
+Snake initSnake(int width, int height, int size){
     Snake snake;
-    int midX = tailleX/2;
-    int midY = tailleY/2;
+    int midX = width/2;
+    int midY = height/2;
     snake.direction = UP;
     snake.score = 0;
     while (size > midY)
@@ -45,7 +14,9 @@ Snake initSnake(int tailleX, int tailleY, int size){
     return snake;
 }
 
-bool checkMove(Position pos){                                           //fix  
+bool checkWall(Position pos, int width, int height){
+    if (pos.x < 0 || pos.x > width || pos.y < 0 || pos.y > width)
+        return false;
     return true;
 }
 
@@ -57,7 +28,7 @@ bool checkBody(std::vector<Position> body, Position pos){
     return true;
 }
 
-bool moveSnake(Snake& snake){
+bool moveSnake(Snake& snake, int width, int height){
     Position next = snake.body[0];
     switch (snake.direction){
         case LEFT:
@@ -73,7 +44,7 @@ bool moveSnake(Snake& snake){
             next.y +=1;
     }
 
-    if (checkMove(next) && checkBody(snake.body, next)){
+    if (checkWall(next, width, height) && checkBody(snake.body, next)){
         snake.body.insert(snake.body.begin(),next);
         snake.body.pop_back();
         return true;
@@ -89,7 +60,7 @@ void direcChange(Snake& s, Direction direc){
 
 int main(){
     Snake s = initSnake(40,40,5);
-    moveSnake(s);
+    moveSnake(s, 40,40);
     return 0;
 }
 

@@ -1,5 +1,5 @@
 #include <iostream>
-#include <array>
+#include <vector>
 //#include <cstdlib>
 
 
@@ -12,6 +12,8 @@ bool operator==(Position const& a, Position const& b) {
     return a.x == b.x && a.y == b.y;
 };
 
-struct Grille{
+struct Grille{//useless
     std::vector<Position> pos;
 };
+
+Position newPos(int x, int y);
