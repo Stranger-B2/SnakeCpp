@@ -1,4 +1,4 @@
-#include "Snake.hpp"
+#include "../include/Snake.hpp"
 
 Snake initSnake(int width, int height, int size){
     Snake snake;
@@ -56,12 +56,6 @@ void direcChange(Snake& s, Direction direc){
     if (s.direction == direc %2)
         return;
     s.direction = direc;
-}
-
-int main(){
-    Snake s = initSnake(40,40,5);
-    moveSnake(s, 40,40);
-    return 0;
 }
 
 //checker les  focntions fixe limite board et utiliser .hpp pour position

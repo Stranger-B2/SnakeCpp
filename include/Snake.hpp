@@ -1,6 +1,8 @@
+#pragma once
+
 #include <iostream>
 #include <vector>
-#include "Position.hpp"
+#include "../include/Position.hpp"
 
 enum Direction{
     LEFT,

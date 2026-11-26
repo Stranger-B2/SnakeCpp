@@ -1,0 +1,5 @@
+/mnt/c/____tempo/IMAC/prog/projet/SnakeC++/CMakeFiles/snake.dir
+/mnt/c/____tempo/IMAC/prog/projet/SnakeC++/CMakeFiles/edit_cache.dir
+/mnt/c/____tempo/IMAC/prog/projet/SnakeC++/CMakeFiles/rebuild_cache.dir
+/mnt/c/____tempo/IMAC/prog/projet/SnakeC++/_deps/terminal_ctrl-build/CMakeFiles/edit_cache.dir
+/mnt/c/____tempo/IMAC/prog/projet/SnakeC++/_deps/terminal_ctrl-build/CMakeFiles/rebuild_cache.dir
