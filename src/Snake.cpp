@@ -10,13 +10,15 @@ Snake initSnake(int width, int height, int size){
         midY+=1;
     snake.body = {};
     for (int i = 0; i < size;i++)
-        snake.body.push_back(newPos(midX, midY-i));
+        snake.body.push_back(newPos(midX, midY+i));
     return snake;
 }
 
 bool checkWall(Position pos, int width, int height){
-    if (pos.x < 0 || pos.x > width || pos.y < 0 || pos.y > width)
+    if (pos.x < 0 || pos.x > (width-1) || pos.y < 0 || pos.y > (height-1)){
+        std::cout << "Walll"<<std::endl;
         return false;
+    }
     return true;
 }
 
@@ -38,10 +40,10 @@ bool moveSnake(Snake& snake, int width, int height){
             next.x +=1;
             break;
         case DOWN:
-            next.y -=1;
+            next.y +=1;
             break;
         default:
-            next.y +=1;
+            next.y -=1;
     }
 
     if (checkWall(next, width, height) && checkBody(snake.body, next)){
@@ -53,8 +55,9 @@ bool moveSnake(Snake& snake, int width, int height){
 }
 
 void direcChange(Snake& s, Direction direc){
-    if (s.direction == direc %2)
+    if (s.direction%2 == direc %2)
         return;
+    std::cout << direc << std::endl;
     s.direction = direc;
 }
 

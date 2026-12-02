@@ -3,12 +3,42 @@
 //#include <cstdlib>
 #include "../include/Position.hpp"
 #include "../include/Snake.hpp"
+#include "../include/Apple.hpp"
 #include "../include/GraphTerminal.hpp"
 
+#include <chrono>
+#include <thread>
+
+#include <ctime>
 
 int main(){
-    Snake s = initSnake(40,40,5);
-    moveSnake(s, 40,40);
+    std::srand(std::time(nullptr));
+    Position sizeGame = newPos(20,20);
+    Snake s = initSnake(20,20,5);
+    newApple(s.body, sizeGame);
+
+    terminal_ctrl::RawModeGuard raw_mode {};
+    showStart(); 
+
+    bool running {true};
+    Direction input = s.direction;
+
+    while (running) {       
+         // Simule une frame avec une pause: ajustez la durée pour changer la vitesse du jeu
+        std::this_thread::sleep_for(std::chrono::milliseconds(100));
+
+        running = emptyControl(input);
+
+        cleanup();
+
+        direcChange(s, input);
+        running = running && moveSnake(s, 20,20);
+        draw(sizeGame, s.body);
+    
+        std::cout << "Snake template\n";
+        std::cout << "Appuyez sur Echap pour quitter\n";
+    }
+    showEnd();
     return 0;
 }
 //g++ -Wall -Wextra -std=c++20 programme.cpp -o programme

@@ -1,1 +1,1 @@
-/usr/bin/c++ CMakeFiles/snake.dir/src/main.cpp.o CMakeFiles/snake.dir/src/Position.cpp.o CMakeFiles/snake.dir/src/Snake.cpp.o CMakeFiles/snake.dir/src/GraphTerminal.cpp.o -o snake
+/usr/bin/c++ CMakeFiles/snake.dir/src/main.cpp.o CMakeFiles/snake.dir/src/Position.cpp.o CMakeFiles/snake.dir/src/Snake.cpp.o CMakeFiles/snake.dir/src/Apple.cpp.o CMakeFiles/snake.dir/src/GraphTerminal.cpp.o -o snake
