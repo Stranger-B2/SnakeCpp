@@ -203,6 +203,7 @@ CMakeFiles/snake.dir/src/Apple.cpp.o: src/Apple.cpp \
 
 CMakeFiles/snake.dir/src/GraphTerminal.cpp.o: src/GraphTerminal.cpp \
   _deps/terminal_ctrl-src/include/terminal_ctrl/terminal_ctrl.hpp \
+  include/Apple.hpp \
   include/GraphTerminal.hpp \
   include/Position.hpp \
   include/Snake.hpp \
@@ -636,6 +637,7 @@ CMakeFiles/snake.dir/src/Position.cpp.o: src/Position.cpp \
   /usr/lib/gcc/x86_64-linux-gnu/11/include/stdint.h
 
 CMakeFiles/snake.dir/src/Snake.cpp.o: src/Snake.cpp \
+  include/Apple.hpp \
   include/Position.hpp \
   include/Snake.hpp \
   /usr/include/alloca.h \

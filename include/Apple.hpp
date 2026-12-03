@@ -4,4 +4,4 @@
 #include <vector>
 #include "../include/Position.hpp"
 
-Position newApple(std::vector<Position> occupied, Position sizeGame);
+void spawn_food(std::vector<Position> occupied, Position sizeGame, std::vector<Position>& apples);

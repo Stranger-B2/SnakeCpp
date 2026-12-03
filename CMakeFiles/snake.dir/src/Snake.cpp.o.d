@@ -162,4 +162,5 @@ CMakeFiles/snake.dir/src/Snake.cpp.o: \
  /usr/include/c++/11/bits/stl_vector.h \
  /usr/include/c++/11/bits/stl_bvector.h \
  /usr/include/c++/11/bits/vector.tcc \
- /mnt/c/____tempo/IMAC/prog/projet/SnakeC++/src/../include/../include/Position.hpp
+ /mnt/c/____tempo/IMAC/prog/projet/SnakeC++/src/../include/../include/Position.hpp \
+ /mnt/c/____tempo/IMAC/prog/projet/SnakeC++/src/../include/../include/Apple.hpp

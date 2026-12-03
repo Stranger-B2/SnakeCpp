@@ -13,9 +13,10 @@
 
 int main(){
     std::srand(std::time(nullptr));
-    Position sizeGame = newPos(20,20);
-    Snake s = initSnake(20,20,5);
-    newApple(s.body, sizeGame);
+    Position sizeGame = newPos(5,15);
+    Snake s = initSnake(sizeGame,3);
+    std::vector<Position> apples ={};
+    spawn_food(s.body, sizeGame, apples);
 
     terminal_ctrl::RawModeGuard raw_mode {};
     showStart(); 
@@ -32,8 +33,8 @@ int main(){
         cleanup();
 
         direcChange(s, input);
-        running = running && moveSnake(s, 20,20);
-        draw(sizeGame, s.body);
+        running = running && moveSnake(s, sizeGame, apples);
+        drawTerminal(sizeGame, s.body, apples);
     
         std::cout << "Snake template\n";
         std::cout << "Appuyez sur Echap pour quitter\n";

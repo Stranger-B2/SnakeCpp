@@ -10,11 +10,11 @@
 enum typeCase{
     EMPTY,
     APPLE,
-    SNAKE
+    SNAKE,
+    BIGSNAKE
 };
 
-void draw(Position size,  std::vector<Position> snakePos);
-
+void drawTerminal(Position size,  std::vector<Position> snakePos, std::vector<Position> apples);
 
 // Retire le curseur et met en place le visuel du jeu
 void showStart();

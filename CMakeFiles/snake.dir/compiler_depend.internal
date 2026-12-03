@@ -205,6 +205,7 @@ CMakeFiles/snake.dir/src/Apple.cpp.o
 CMakeFiles/snake.dir/src/GraphTerminal.cpp.o
  /mnt/c/____tempo/IMAC/prog/projet/SnakeC++/src/GraphTerminal.cpp
  /mnt/c/____tempo/IMAC/prog/projet/SnakeC++/_deps/terminal_ctrl-src/include/terminal_ctrl/terminal_ctrl.hpp
+ /mnt/c/____tempo/IMAC/prog/projet/SnakeC++/include/Apple.hpp
  /mnt/c/____tempo/IMAC/prog/projet/SnakeC++/include/GraphTerminal.hpp
  /mnt/c/____tempo/IMAC/prog/projet/SnakeC++/include/Position.hpp
  /mnt/c/____tempo/IMAC/prog/projet/SnakeC++/include/Snake.hpp
@@ -640,6 +641,7 @@ CMakeFiles/snake.dir/src/Position.cpp.o
 
 CMakeFiles/snake.dir/src/Snake.cpp.o
  /mnt/c/____tempo/IMAC/prog/projet/SnakeC++/src/Snake.cpp
+ /mnt/c/____tempo/IMAC/prog/projet/SnakeC++/include/Apple.hpp
  /mnt/c/____tempo/IMAC/prog/projet/SnakeC++/include/Position.hpp
  /mnt/c/____tempo/IMAC/prog/projet/SnakeC++/include/Snake.hpp
  /usr/include/alloca.h

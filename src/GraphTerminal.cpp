@@ -1,25 +1,32 @@
 #include "../include/GraphTerminal.hpp"
 
-void draw(Position size, std::vector<Position> snakePos){
+void drawTerminal(Position size, std::vector<Position> snakePos, std::vector<Position> apples){
     std::vector<std::vector<typeCase>> objects {{}};
-    for(int i = 0; i < size.x; i++){
-        for(int j = 0; j < size.y; j++){
+    for(int i = 0; i < size.y; i++){
+        for(int j = 0; j < size.x; j++){
             objects[i].push_back(EMPTY);
         }
         objects.push_back({});
     }
-    for(int m = 0; m < snakePos.size(); m++){
+    objects[snakePos[0].y][snakePos[0].x] = BIGSNAKE;
+    for(int m = 1; m < snakePos.size(); m++){
         objects[snakePos[m].y][snakePos[m].x] = SNAKE;
     }
-    
-    for(int j = 0; j < size.y; j++)
+    for(int m = 0; m < apples.size(); m++){
+        objects[apples[m].y][apples[m].x] = APPLE;
+    }
+
+    for(int j = 0; j < size.x; j++)
         std::cout << "##";
     std::cout << "#####" << std::endl;
 
-    for(int i = 0; i < size.x; i++){
+    for(int i = 0; i < size.y; i++){
         std::cout << "##";
-        for(int j = 0; j < size.y; j++){
+        for(int j = 0; j < size.x; j++){
             switch(objects[i][j]){
+                case BIGSNAKE:
+                    std::cout << " O";
+                    break;
                 case SNAKE:
                     std::cout << " o";
                     break;
@@ -33,7 +40,7 @@ void draw(Position size, std::vector<Position> snakePos){
         std::cout << " ##" << std::endl;
     }
 
-    for(int j = 0; j < size.y; j++)
+    for(int j = 0; j < size.x; j++)
         std::cout << "##";
     std::cout << "#####" << std::endl;
 }

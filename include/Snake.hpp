@@ -3,6 +3,7 @@
 #include <iostream>
 #include <vector>
 #include "../include/Position.hpp"
+#include "../include/Apple.hpp"
 
 enum Direction{
     LEFT,
@@ -17,13 +18,13 @@ struct Snake{
     int score;
 };
 
-Snake initSnake(int width, int height, int size);
+Snake initSnake(Position sizeGame, int size);
 
-bool checkWall(Position pos, int width, int height);
+bool checkWall(Position pos, Position sizeGame);
 
 bool checkBody(std::vector<Position> body, Position pos);
 
-bool moveSnake(Snake& snake, int width, int height);
+bool moveSnake(Snake& snake, Position sizeGame, std::vector<Position>& apples);
 
 void direcChange(Snake& s, Direction direc);
 
