@@ -1,7 +1,7 @@
 CMakeFiles/snake.dir/src/Snake.cpp.o: \
  /mnt/c/____tempo/IMAC/prog/projet/SnakeC++/src/Snake.cpp \
  /usr/include/stdc-predef.h \
- /mnt/c/____tempo/IMAC/prog/projet/SnakeC++/src/../include/Snake.hpp \
+ /mnt/c/____tempo/IMAC/prog/projet/SnakeC++/include/Snake.hpp \
  /usr/include/c++/11/iostream \
  /usr/include/x86_64-linux-gnu/c++/11/bits/c++config.h \
  /usr/include/x86_64-linux-gnu/c++/11/bits/os_defines.h \
@@ -162,5 +162,5 @@ CMakeFiles/snake.dir/src/Snake.cpp.o: \
  /usr/include/c++/11/bits/stl_vector.h \
  /usr/include/c++/11/bits/stl_bvector.h \
  /usr/include/c++/11/bits/vector.tcc \
- /mnt/c/____tempo/IMAC/prog/projet/SnakeC++/src/../include/../include/Position.hpp \
- /mnt/c/____tempo/IMAC/prog/projet/SnakeC++/src/../include/../include/Apple.hpp
+ /mnt/c/____tempo/IMAC/prog/projet/SnakeC++/include/Position.hpp \
+ /mnt/c/____tempo/IMAC/prog/projet/SnakeC++/include/Apple.hpp

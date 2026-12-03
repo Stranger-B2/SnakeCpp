@@ -1,4 +1,4 @@
-#include "../include/Snake.hpp"
+#include "Snake.hpp"
 
 Snake initSnake(Position sizeGame, int size){
     Snake snake;

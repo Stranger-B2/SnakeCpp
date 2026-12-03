@@ -85,6 +85,51 @@ rebuild_cache:
 rebuild_cache/fast: rebuild_cache
 .PHONY : rebuild_cache/fast
 
+# Special rule for the target list_install_components
+list_install_components:
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --cyan "Available install components are: \"Unspecified\""
+.PHONY : list_install_components
+
+# Special rule for the target list_install_components
+list_install_components/fast: list_install_components
+.PHONY : list_install_components/fast
+
+# Special rule for the target install
+install: preinstall
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --cyan "Install the project..."
+	/snap/cmake/1587/bin/cmake -P cmake_install.cmake
+.PHONY : install
+
+# Special rule for the target install
+install/fast: preinstall/fast
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --cyan "Install the project..."
+	/snap/cmake/1587/bin/cmake -P cmake_install.cmake
+.PHONY : install/fast
+
+# Special rule for the target install/local
+install/local: preinstall
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --cyan "Installing only the local directory..."
+	/snap/cmake/1587/bin/cmake -DCMAKE_INSTALL_LOCAL_ONLY=1 -P cmake_install.cmake
+.PHONY : install/local
+
+# Special rule for the target install/local
+install/local/fast: preinstall/fast
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --cyan "Installing only the local directory..."
+	/snap/cmake/1587/bin/cmake -DCMAKE_INSTALL_LOCAL_ONLY=1 -P cmake_install.cmake
+.PHONY : install/local/fast
+
+# Special rule for the target install/strip
+install/strip: preinstall
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --cyan "Installing the project stripped..."
+	/snap/cmake/1587/bin/cmake -DCMAKE_INSTALL_DO_STRIP=1 -P cmake_install.cmake
+.PHONY : install/strip
+
+# Special rule for the target install/strip
+install/strip/fast: preinstall/fast
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --cyan "Installing the project stripped..."
+	/snap/cmake/1587/bin/cmake -DCMAKE_INSTALL_DO_STRIP=1 -P cmake_install.cmake
+.PHONY : install/strip/fast
+
 # The main all target
 all: cmake_check_build_system
 	$(CMAKE_COMMAND) -E cmake_progress_start /mnt/c/____tempo/IMAC/prog/projet/SnakeC++/CMakeFiles /mnt/c/____tempo/IMAC/prog/projet/SnakeC++//CMakeFiles/progress.marks
@@ -130,12 +175,150 @@ snake/fast:
 .PHONY : snake/fast
 
 #=============================================================================
+# Target rules for targets named msdfgen
+
+# Build rule for target.
+msdfgen: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 msdfgen
+.PHONY : msdfgen
+
+# fast build rule for target.
+msdfgen/fast:
+	$(MAKE) $(MAKESILENT) -f lib/piksel/CMakeFiles/msdfgen.dir/build.make lib/piksel/CMakeFiles/msdfgen.dir/build
+.PHONY : msdfgen/fast
+
+#=============================================================================
+# Target rules for targets named cpp-base64
+
+# Build rule for target.
+cpp-base64: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 cpp-base64
+.PHONY : cpp-base64
+
+# fast build rule for target.
+cpp-base64/fast:
+	$(MAKE) $(MAKESILENT) -f lib/piksel/CMakeFiles/cpp-base64.dir/build.make lib/piksel/CMakeFiles/cpp-base64.dir/build
+.PHONY : cpp-base64/fast
+
+#=============================================================================
+# Target rules for targets named json11
+
+# Build rule for target.
+json11: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 json11
+.PHONY : json11
+
+# fast build rule for target.
+json11/fast:
+	$(MAKE) $(MAKESILENT) -f lib/piksel/CMakeFiles/json11.dir/build.make lib/piksel/CMakeFiles/json11.dir/build
+.PHONY : json11/fast
+
+#=============================================================================
+# Target rules for targets named piksel
+
+# Build rule for target.
+piksel: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 piksel
+.PHONY : piksel
+
+# fast build rule for target.
+piksel/fast:
+	$(MAKE) $(MAKESILENT) -f lib/piksel/CMakeFiles/piksel.dir/build.make lib/piksel/CMakeFiles/piksel.dir/build
+.PHONY : piksel/fast
+
+#=============================================================================
+# Target rules for targets named glad
+
+# Build rule for target.
+glad: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 glad
+.PHONY : glad
+
+# fast build rule for target.
+glad/fast:
+	$(MAKE) $(MAKESILENT) -f lib/piksel/CMakeFiles/glad.dir/build.make lib/piksel/CMakeFiles/glad.dir/build
+.PHONY : glad/fast
+
+#=============================================================================
+# Target rules for targets named make_data_directory
+
+# Build rule for target.
+make_data_directory: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 make_data_directory
+.PHONY : make_data_directory
+
+# fast build rule for target.
+make_data_directory/fast:
+	$(MAKE) $(MAKESILENT) -f lib/piksel/CMakeFiles/make_data_directory.dir/build.make lib/piksel/CMakeFiles/make_data_directory.dir/build
+.PHONY : make_data_directory/fast
+
+#=============================================================================
+# Target rules for targets named touch_dummy
+
+# Build rule for target.
+touch_dummy: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 touch_dummy
+.PHONY : touch_dummy
+
+# fast build rule for target.
+touch_dummy/fast:
+	$(MAKE) $(MAKESILENT) -f lib/piksel/CMakeFiles/touch_dummy.dir/build.make lib/piksel/CMakeFiles/touch_dummy.dir/build
+.PHONY : touch_dummy/fast
+
+#=============================================================================
+# Target rules for targets named copy_data_directory
+
+# Build rule for target.
+copy_data_directory: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 copy_data_directory
+.PHONY : copy_data_directory
+
+# fast build rule for target.
+copy_data_directory/fast:
+	$(MAKE) $(MAKESILENT) -f lib/piksel/CMakeFiles/copy_data_directory.dir/build.make lib/piksel/CMakeFiles/copy_data_directory.dir/build
+.PHONY : copy_data_directory/fast
+
+#=============================================================================
+# Target rules for targets named uninstall
+
+# Build rule for target.
+uninstall: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 uninstall
+.PHONY : uninstall
+
+# fast build rule for target.
+uninstall/fast:
+	$(MAKE) $(MAKESILENT) -f lib/piksel/lib/glfw/CMakeFiles/uninstall.dir/build.make lib/piksel/lib/glfw/CMakeFiles/uninstall.dir/build
+.PHONY : uninstall/fast
+
+#=============================================================================
+# Target rules for targets named glfw
+
+# Build rule for target.
+glfw: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 glfw
+.PHONY : glfw
+
+# fast build rule for target.
+glfw/fast:
+	$(MAKE) $(MAKESILENT) -f lib/piksel/lib/glfw/src/CMakeFiles/glfw.dir/build.make lib/piksel/lib/glfw/src/CMakeFiles/glfw.dir/build
+.PHONY : glfw/fast
+
+#=============================================================================
 # Convenience rules to build test dependencies.
 
 # Build the dependencies of a test.
 test_prep/all: cmake_check_build_system
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 test_prep/all
 .PHONY : test_prep/all
+
+install_prep/Unspecified: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 install_prep/Unspecified
+.PHONY : install_prep/Unspecified
+
+install_prep/all: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 install_prep/all
+.PHONY : install_prep/all
 
 src/Apple.o: src/Apple.cpp.o
 .PHONY : src/Apple.o
@@ -160,6 +343,30 @@ src/Apple.s: src/Apple.cpp.s
 src/Apple.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/snake.dir/build.make CMakeFiles/snake.dir/src/Apple.cpp.s
 .PHONY : src/Apple.cpp.s
+
+src/GraphPiksel.o: src/GraphPiksel.cpp.o
+.PHONY : src/GraphPiksel.o
+
+# target to build an object file
+src/GraphPiksel.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/snake.dir/build.make CMakeFiles/snake.dir/src/GraphPiksel.cpp.o
+.PHONY : src/GraphPiksel.cpp.o
+
+src/GraphPiksel.i: src/GraphPiksel.cpp.i
+.PHONY : src/GraphPiksel.i
+
+# target to preprocess a source file
+src/GraphPiksel.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/snake.dir/build.make CMakeFiles/snake.dir/src/GraphPiksel.cpp.i
+.PHONY : src/GraphPiksel.cpp.i
+
+src/GraphPiksel.s: src/GraphPiksel.cpp.s
+.PHONY : src/GraphPiksel.s
+
+# target to generate assembly for a file
+src/GraphPiksel.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/snake.dir/build.make CMakeFiles/snake.dir/src/GraphPiksel.cpp.s
+.PHONY : src/GraphPiksel.cpp.s
 
 src/GraphTerminal.o: src/GraphTerminal.cpp.o
 .PHONY : src/GraphTerminal.o
@@ -264,11 +471,28 @@ help:
 	@echo "... clean"
 	@echo "... depend"
 	@echo "... edit_cache"
+	@echo "... install"
+	@echo "... install/local"
+	@echo "... install/strip"
+	@echo "... list_install_components"
 	@echo "... rebuild_cache"
+	@echo "... copy_data_directory"
+	@echo "... make_data_directory"
+	@echo "... touch_dummy"
+	@echo "... uninstall"
+	@echo "... cpp-base64"
+	@echo "... glad"
+	@echo "... glfw"
+	@echo "... json11"
+	@echo "... msdfgen"
+	@echo "... piksel"
 	@echo "... snake"
 	@echo "... src/Apple.o"
 	@echo "... src/Apple.i"
 	@echo "... src/Apple.s"
+	@echo "... src/GraphPiksel.o"
+	@echo "... src/GraphPiksel.i"
+	@echo "... src/GraphPiksel.s"
 	@echo "... src/GraphTerminal.o"
 	@echo "... src/GraphTerminal.i"
 	@echo "... src/GraphTerminal.s"

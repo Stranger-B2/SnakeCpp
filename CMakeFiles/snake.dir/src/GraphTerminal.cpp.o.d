@@ -1,7 +1,7 @@
 CMakeFiles/snake.dir/src/GraphTerminal.cpp.o: \
  /mnt/c/____tempo/IMAC/prog/projet/SnakeC++/src/GraphTerminal.cpp \
  /usr/include/stdc-predef.h \
- /mnt/c/____tempo/IMAC/prog/projet/SnakeC++/src/../include/GraphTerminal.hpp \
+ /mnt/c/____tempo/IMAC/prog/projet/SnakeC++/include/GraphTerminal.hpp \
  /usr/include/c++/11/iostream \
  /usr/include/x86_64-linux-gnu/c++/11/bits/c++config.h \
  /usr/include/x86_64-linux-gnu/c++/11/bits/os_defines.h \
@@ -163,9 +163,9 @@ CMakeFiles/snake.dir/src/GraphTerminal.cpp.o: \
  /usr/include/c++/11/bits/stl_bvector.h \
  /usr/include/c++/11/bits/vector.tcc /usr/include/c++/11/array \
  /usr/include/c++/11/utility /usr/include/c++/11/bits/stl_relops.h \
- /mnt/c/____tempo/IMAC/prog/projet/SnakeC++/src/../include/Position.hpp \
- /mnt/c/____tempo/IMAC/prog/projet/SnakeC++/src/../include/Snake.hpp \
- /mnt/c/____tempo/IMAC/prog/projet/SnakeC++/src/../include/../include/Apple.hpp \
+ /mnt/c/____tempo/IMAC/prog/projet/SnakeC++/include/Position.hpp \
+ /mnt/c/____tempo/IMAC/prog/projet/SnakeC++/include/Snake.hpp \
+ /mnt/c/____tempo/IMAC/prog/projet/SnakeC++/include/Apple.hpp \
  /mnt/c/____tempo/IMAC/prog/projet/SnakeC++/_deps/terminal_ctrl-src/include/terminal_ctrl/terminal_ctrl.hpp \
  /usr/include/c++/11/optional \
  /usr/include/c++/11/bits/enable_special_members.h /usr/include/termios.h \

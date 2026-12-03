@@ -1,4 +1,4 @@
-#include "../include/Position.hpp"
+#include "Position.hpp"
 
 Position newPos(int x, int y){
     Position pos;

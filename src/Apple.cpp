@@ -1,4 +1,4 @@
-#include "../include/Apple.hpp"
+#include "Apple.hpp"
 
 void spawn_food(std::vector<Position> occupied, Position sizeGame, std::vector<Position>& apples){
     Position pos;

@@ -76,71 +76,85 @@ CMakeFiles/snake.dir/src/main.cpp.o: CMakeFiles/snake.dir/flags.make
 CMakeFiles/snake.dir/src/main.cpp.o: src/main.cpp
 CMakeFiles/snake.dir/src/main.cpp.o: CMakeFiles/snake.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/____tempo/IMAC/prog/projet/SnakeC++/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/snake.dir/src/main.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/snake.dir/src/main.cpp.o -MF CMakeFiles/snake.dir/src/main.cpp.o.d -o CMakeFiles/snake.dir/src/main.cpp.o -c /mnt/c/____tempo/IMAC/prog/projet/SnakeC++/src/main.cpp
+	g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/snake.dir/src/main.cpp.o -MF CMakeFiles/snake.dir/src/main.cpp.o.d -o CMakeFiles/snake.dir/src/main.cpp.o -c /mnt/c/____tempo/IMAC/prog/projet/SnakeC++/src/main.cpp
 
 CMakeFiles/snake.dir/src/main.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/snake.dir/src/main.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/____tempo/IMAC/prog/projet/SnakeC++/src/main.cpp > CMakeFiles/snake.dir/src/main.cpp.i
+	g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/____tempo/IMAC/prog/projet/SnakeC++/src/main.cpp > CMakeFiles/snake.dir/src/main.cpp.i
 
 CMakeFiles/snake.dir/src/main.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/snake.dir/src/main.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/____tempo/IMAC/prog/projet/SnakeC++/src/main.cpp -o CMakeFiles/snake.dir/src/main.cpp.s
+	g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/____tempo/IMAC/prog/projet/SnakeC++/src/main.cpp -o CMakeFiles/snake.dir/src/main.cpp.s
 
 CMakeFiles/snake.dir/src/Position.cpp.o: CMakeFiles/snake.dir/flags.make
 CMakeFiles/snake.dir/src/Position.cpp.o: src/Position.cpp
 CMakeFiles/snake.dir/src/Position.cpp.o: CMakeFiles/snake.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/____tempo/IMAC/prog/projet/SnakeC++/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/snake.dir/src/Position.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/snake.dir/src/Position.cpp.o -MF CMakeFiles/snake.dir/src/Position.cpp.o.d -o CMakeFiles/snake.dir/src/Position.cpp.o -c /mnt/c/____tempo/IMAC/prog/projet/SnakeC++/src/Position.cpp
+	g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/snake.dir/src/Position.cpp.o -MF CMakeFiles/snake.dir/src/Position.cpp.o.d -o CMakeFiles/snake.dir/src/Position.cpp.o -c /mnt/c/____tempo/IMAC/prog/projet/SnakeC++/src/Position.cpp
 
 CMakeFiles/snake.dir/src/Position.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/snake.dir/src/Position.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/____tempo/IMAC/prog/projet/SnakeC++/src/Position.cpp > CMakeFiles/snake.dir/src/Position.cpp.i
+	g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/____tempo/IMAC/prog/projet/SnakeC++/src/Position.cpp > CMakeFiles/snake.dir/src/Position.cpp.i
 
 CMakeFiles/snake.dir/src/Position.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/snake.dir/src/Position.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/____tempo/IMAC/prog/projet/SnakeC++/src/Position.cpp -o CMakeFiles/snake.dir/src/Position.cpp.s
+	g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/____tempo/IMAC/prog/projet/SnakeC++/src/Position.cpp -o CMakeFiles/snake.dir/src/Position.cpp.s
 
 CMakeFiles/snake.dir/src/Snake.cpp.o: CMakeFiles/snake.dir/flags.make
 CMakeFiles/snake.dir/src/Snake.cpp.o: src/Snake.cpp
 CMakeFiles/snake.dir/src/Snake.cpp.o: CMakeFiles/snake.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/____tempo/IMAC/prog/projet/SnakeC++/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/snake.dir/src/Snake.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/snake.dir/src/Snake.cpp.o -MF CMakeFiles/snake.dir/src/Snake.cpp.o.d -o CMakeFiles/snake.dir/src/Snake.cpp.o -c /mnt/c/____tempo/IMAC/prog/projet/SnakeC++/src/Snake.cpp
+	g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/snake.dir/src/Snake.cpp.o -MF CMakeFiles/snake.dir/src/Snake.cpp.o.d -o CMakeFiles/snake.dir/src/Snake.cpp.o -c /mnt/c/____tempo/IMAC/prog/projet/SnakeC++/src/Snake.cpp
 
 CMakeFiles/snake.dir/src/Snake.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/snake.dir/src/Snake.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/____tempo/IMAC/prog/projet/SnakeC++/src/Snake.cpp > CMakeFiles/snake.dir/src/Snake.cpp.i
+	g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/____tempo/IMAC/prog/projet/SnakeC++/src/Snake.cpp > CMakeFiles/snake.dir/src/Snake.cpp.i
 
 CMakeFiles/snake.dir/src/Snake.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/snake.dir/src/Snake.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/____tempo/IMAC/prog/projet/SnakeC++/src/Snake.cpp -o CMakeFiles/snake.dir/src/Snake.cpp.s
+	g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/____tempo/IMAC/prog/projet/SnakeC++/src/Snake.cpp -o CMakeFiles/snake.dir/src/Snake.cpp.s
 
 CMakeFiles/snake.dir/src/Apple.cpp.o: CMakeFiles/snake.dir/flags.make
 CMakeFiles/snake.dir/src/Apple.cpp.o: src/Apple.cpp
 CMakeFiles/snake.dir/src/Apple.cpp.o: CMakeFiles/snake.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/____tempo/IMAC/prog/projet/SnakeC++/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/snake.dir/src/Apple.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/snake.dir/src/Apple.cpp.o -MF CMakeFiles/snake.dir/src/Apple.cpp.o.d -o CMakeFiles/snake.dir/src/Apple.cpp.o -c /mnt/c/____tempo/IMAC/prog/projet/SnakeC++/src/Apple.cpp
+	g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/snake.dir/src/Apple.cpp.o -MF CMakeFiles/snake.dir/src/Apple.cpp.o.d -o CMakeFiles/snake.dir/src/Apple.cpp.o -c /mnt/c/____tempo/IMAC/prog/projet/SnakeC++/src/Apple.cpp
 
 CMakeFiles/snake.dir/src/Apple.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/snake.dir/src/Apple.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/____tempo/IMAC/prog/projet/SnakeC++/src/Apple.cpp > CMakeFiles/snake.dir/src/Apple.cpp.i
+	g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/____tempo/IMAC/prog/projet/SnakeC++/src/Apple.cpp > CMakeFiles/snake.dir/src/Apple.cpp.i
 
 CMakeFiles/snake.dir/src/Apple.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/snake.dir/src/Apple.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/____tempo/IMAC/prog/projet/SnakeC++/src/Apple.cpp -o CMakeFiles/snake.dir/src/Apple.cpp.s
+	g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/____tempo/IMAC/prog/projet/SnakeC++/src/Apple.cpp -o CMakeFiles/snake.dir/src/Apple.cpp.s
 
 CMakeFiles/snake.dir/src/GraphTerminal.cpp.o: CMakeFiles/snake.dir/flags.make
 CMakeFiles/snake.dir/src/GraphTerminal.cpp.o: src/GraphTerminal.cpp
 CMakeFiles/snake.dir/src/GraphTerminal.cpp.o: CMakeFiles/snake.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/____tempo/IMAC/prog/projet/SnakeC++/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/snake.dir/src/GraphTerminal.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/snake.dir/src/GraphTerminal.cpp.o -MF CMakeFiles/snake.dir/src/GraphTerminal.cpp.o.d -o CMakeFiles/snake.dir/src/GraphTerminal.cpp.o -c /mnt/c/____tempo/IMAC/prog/projet/SnakeC++/src/GraphTerminal.cpp
+	g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/snake.dir/src/GraphTerminal.cpp.o -MF CMakeFiles/snake.dir/src/GraphTerminal.cpp.o.d -o CMakeFiles/snake.dir/src/GraphTerminal.cpp.o -c /mnt/c/____tempo/IMAC/prog/projet/SnakeC++/src/GraphTerminal.cpp
 
 CMakeFiles/snake.dir/src/GraphTerminal.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/snake.dir/src/GraphTerminal.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/____tempo/IMAC/prog/projet/SnakeC++/src/GraphTerminal.cpp > CMakeFiles/snake.dir/src/GraphTerminal.cpp.i
+	g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/____tempo/IMAC/prog/projet/SnakeC++/src/GraphTerminal.cpp > CMakeFiles/snake.dir/src/GraphTerminal.cpp.i
 
 CMakeFiles/snake.dir/src/GraphTerminal.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/snake.dir/src/GraphTerminal.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/____tempo/IMAC/prog/projet/SnakeC++/src/GraphTerminal.cpp -o CMakeFiles/snake.dir/src/GraphTerminal.cpp.s
+	g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/____tempo/IMAC/prog/projet/SnakeC++/src/GraphTerminal.cpp -o CMakeFiles/snake.dir/src/GraphTerminal.cpp.s
+
+CMakeFiles/snake.dir/src/GraphPiksel.cpp.o: CMakeFiles/snake.dir/flags.make
+CMakeFiles/snake.dir/src/GraphPiksel.cpp.o: src/GraphPiksel.cpp
+CMakeFiles/snake.dir/src/GraphPiksel.cpp.o: CMakeFiles/snake.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/____tempo/IMAC/prog/projet/SnakeC++/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/snake.dir/src/GraphPiksel.cpp.o"
+	g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/snake.dir/src/GraphPiksel.cpp.o -MF CMakeFiles/snake.dir/src/GraphPiksel.cpp.o.d -o CMakeFiles/snake.dir/src/GraphPiksel.cpp.o -c /mnt/c/____tempo/IMAC/prog/projet/SnakeC++/src/GraphPiksel.cpp
+
+CMakeFiles/snake.dir/src/GraphPiksel.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/snake.dir/src/GraphPiksel.cpp.i"
+	g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/____tempo/IMAC/prog/projet/SnakeC++/src/GraphPiksel.cpp > CMakeFiles/snake.dir/src/GraphPiksel.cpp.i
+
+CMakeFiles/snake.dir/src/GraphPiksel.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/snake.dir/src/GraphPiksel.cpp.s"
+	g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/____tempo/IMAC/prog/projet/SnakeC++/src/GraphPiksel.cpp -o CMakeFiles/snake.dir/src/GraphPiksel.cpp.s
 
 # Object files for target snake
 snake_OBJECTS = \
@@ -148,7 +162,8 @@ snake_OBJECTS = \
 "CMakeFiles/snake.dir/src/Position.cpp.o" \
 "CMakeFiles/snake.dir/src/Snake.cpp.o" \
 "CMakeFiles/snake.dir/src/Apple.cpp.o" \
-"CMakeFiles/snake.dir/src/GraphTerminal.cpp.o"
+"CMakeFiles/snake.dir/src/GraphTerminal.cpp.o" \
+"CMakeFiles/snake.dir/src/GraphPiksel.cpp.o"
 
 # External object files for target snake
 snake_EXTERNAL_OBJECTS =
@@ -158,9 +173,19 @@ snake: CMakeFiles/snake.dir/src/Position.cpp.o
 snake: CMakeFiles/snake.dir/src/Snake.cpp.o
 snake: CMakeFiles/snake.dir/src/Apple.cpp.o
 snake: CMakeFiles/snake.dir/src/GraphTerminal.cpp.o
+snake: CMakeFiles/snake.dir/src/GraphPiksel.cpp.o
 snake: CMakeFiles/snake.dir/build.make
+snake: lib/piksel/libpiksel.a
+snake: lib/piksel/libglad.a
+snake: lib/piksel/lib/glfw/src/libglfw3.a
+snake: /usr/lib/x86_64-linux-gnu/librt.a
+snake: /usr/lib/x86_64-linux-gnu/libm.so
+snake: /usr/lib/x86_64-linux-gnu/libX11.so
+snake: lib/piksel/libmsdfgen.a
+snake: lib/piksel/libcpp-base64.a
+snake: lib/piksel/libjson11.a
 snake: CMakeFiles/snake.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/mnt/c/____tempo/IMAC/prog/projet/SnakeC++/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Linking CXX executable snake"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/mnt/c/____tempo/IMAC/prog/projet/SnakeC++/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Linking CXX executable snake"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/snake.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.

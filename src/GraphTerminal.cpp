@@ -1,4 +1,4 @@
-#include "../include/GraphTerminal.hpp"
+#include "GraphTerminal.hpp"
 
 void drawTerminal(Position size, std::vector<Position> snakePos, std::vector<Position> apples){
     std::vector<std::vector<typeCase>> objects {{}};

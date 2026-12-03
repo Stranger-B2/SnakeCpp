@@ -1,0 +1,5 @@
+# Hashes of file build rules.
+389b2b345787ae01c14ce668c8efc342 lib/piksel/CMakeFiles/copy_data_directory
+cb73c0fbc182e3c16c65e910c93ee70e lib/piksel/CMakeFiles/make_data_directory
+cbbb48eb5954c20fd71c5227ff593df4 lib/piksel/CMakeFiles/touch_dummy
+ba5713ef7c30b2a2be172a74a343b43f lib/piksel/lib/glfw/CMakeFiles/uninstall

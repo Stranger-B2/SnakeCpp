@@ -2,7 +2,10 @@
 	"InstallScripts" : 
 	[
 		"/mnt/c/____tempo/IMAC/prog/projet/SnakeC++/cmake_install.cmake",
-		"/mnt/c/____tempo/IMAC/prog/projet/SnakeC++/_deps/terminal_ctrl-build/cmake_install.cmake"
+		"/mnt/c/____tempo/IMAC/prog/projet/SnakeC++/_deps/terminal_ctrl-build/cmake_install.cmake",
+		"/mnt/c/____tempo/IMAC/prog/projet/SnakeC++/lib/piksel/cmake_install.cmake",
+		"/mnt/c/____tempo/IMAC/prog/projet/SnakeC++/lib/piksel/lib/glfw/cmake_install.cmake",
+		"/mnt/c/____tempo/IMAC/prog/projet/SnakeC++/lib/piksel/lib/glfw/src/cmake_install.cmake"
 	],
 	"Parallel" : false
 }

@@ -1,10 +1,12 @@
 #include <iostream>
 #include <array>
 //#include <cstdlib>
-#include "../include/Position.hpp"
-#include "../include/Snake.hpp"
-#include "../include/Apple.hpp"
-#include "../include/GraphTerminal.hpp"
+#include "Position.hpp"
+#include "Snake.hpp"
+#include "Apple.hpp"
+
+#include "GraphTerminal.hpp"
+#include "GraphPiksel.hpp"
 
 #include <chrono>
 #include <thread>
@@ -13,14 +15,24 @@
 
 int main(){
     std::srand(std::time(nullptr));
-    Position sizeGame = newPos(5,15);
+    
+    Position sizeGame = newPos(20,20);
     Snake s = initSnake(sizeGame,3);
     std::vector<Position> apples ={};
     spawn_food(s.body, sizeGame, apples);
+    bool terminalMode = false;
 
-    terminal_ctrl::RawModeGuard raw_mode {};
-    showStart(); 
-
+    if(terminalMode){
+        terminal_ctrl::RawModeGuard raw_mode {};
+        showStart(); 
+    }else{
+        App app;
+        app.sizeGame = sizeGame;
+        app.start();
+    }
+    std::cout << "stop" << std::endl;
+    //std::this_thread::sleep_for(std::chrono::milliseconds(100));
+    /*
     bool running {true};
     Direction input = s.direction;
 
@@ -39,7 +51,7 @@ int main(){
         std::cout << "Snake template\n";
         std::cout << "Appuyez sur Echap pour quitter\n";
     }
-    showEnd();
+    showEnd();*/
     return 0;
 }
 //g++ -Wall -Wextra -std=c++20 programme.cpp -o programme

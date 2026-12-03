@@ -2,8 +2,8 @@
 
 #include <iostream>
 #include <vector>
-#include "../include/Position.hpp"
-#include "../include/Apple.hpp"
+#include "Position.hpp"
+#include "Apple.hpp"
 
 enum Direction{
     LEFT,
