@@ -22,17 +22,19 @@ int main(){
     spawn_food(s.body, sizeGame, apples);
     bool terminalMode = false;
 
-    if(terminalMode){
-        terminal_ctrl::RawModeGuard raw_mode {};
-        showStart(); 
-    }else{
+    if(!terminalMode){
         App app;
         app.sizeGame = sizeGame;
+        app.s = s;
+        app.apples = apples;
+        app.running = true;
+        app.input = s.direction;
         app.start();
     }
-    std::cout << "stop" << std::endl;
-    //std::this_thread::sleep_for(std::chrono::milliseconds(100));
-    /*
+    
+    terminal_ctrl::RawModeGuard raw_mode {};
+    showStart(); 
+
     bool running {true};
     Direction input = s.direction;
 
@@ -51,7 +53,7 @@ int main(){
         std::cout << "Snake template\n";
         std::cout << "Appuyez sur Echap pour quitter\n";
     }
-    showEnd();*/
+    showEnd();
     return 0;
 }
 //g++ -Wall -Wextra -std=c++20 programme.cpp -o programme

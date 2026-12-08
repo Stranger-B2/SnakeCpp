@@ -202,8 +202,12 @@ CMakeFiles/snake.dir/src/Apple.cpp.o: src/Apple.cpp \
   /usr/lib/gcc/x86_64-linux-gnu/11/include/stdint.h
 
 CMakeFiles/snake.dir/src/GraphPiksel.cpp.o: src/GraphPiksel.cpp \
+  _deps/terminal_ctrl-src/include/terminal_ctrl/terminal_ctrl.hpp \
+  include/Apple.hpp \
   include/GraphPiksel.hpp \
+  include/GraphTerminal.hpp \
   include/Position.hpp \
+  include/Snake.hpp \
   lib/piksel/lib/glad/include/KHR/khrplatform.h \
   lib/piksel/lib/glad/include/glad/glad.h \
   lib/piksel/lib/glfw/include/GLFW/glfw3.h \
@@ -326,12 +330,19 @@ CMakeFiles/snake.dir/src/GraphPiksel.cpp.o: src/GraphPiksel.cpp \
   /usr/include/alloca.h \
   /usr/include/asm-generic/errno-base.h \
   /usr/include/asm-generic/errno.h \
+  /usr/include/asm-generic/ioctl.h \
+  /usr/include/asm-generic/ioctls.h \
   /usr/include/assert.h \
   /usr/include/c++/11/array \
+  /usr/include/c++/11/atomic \
   /usr/include/c++/11/backward/binders.h \
   /usr/include/c++/11/bits/algorithmfwd.h \
   /usr/include/c++/11/bits/alloc_traits.h \
   /usr/include/c++/11/bits/allocator.h \
+  /usr/include/c++/11/bits/atomic_base.h \
+  /usr/include/c++/11/bits/atomic_lockfree_defines.h \
+  /usr/include/c++/11/bits/atomic_timed_wait.h \
+  /usr/include/c++/11/bits/atomic_wait.h \
   /usr/include/c++/11/bits/basic_ios.h \
   /usr/include/c++/11/bits/basic_ios.tcc \
   /usr/include/c++/11/bits/basic_string.h \
@@ -343,6 +354,7 @@ CMakeFiles/snake.dir/src/GraphPiksel.cpp.o: src/GraphPiksel.cpp \
   /usr/include/c++/11/bits/cxxabi_forced.h \
   /usr/include/c++/11/bits/cxxabi_init_exception.h \
   /usr/include/c++/11/bits/deque.tcc \
+  /usr/include/c++/11/bits/enable_special_members.h \
   /usr/include/c++/11/bits/erase_if.h \
   /usr/include/c++/11/bits/exception.h \
   /usr/include/c++/11/bits/exception_defines.h \
@@ -366,14 +378,19 @@ CMakeFiles/snake.dir/src/GraphPiksel.cpp.o: src/GraphPiksel.cpp \
   /usr/include/c++/11/bits/node_handle.h \
   /usr/include/c++/11/bits/ostream.tcc \
   /usr/include/c++/11/bits/ostream_insert.h \
+  /usr/include/c++/11/bits/parse_numbers.h \
   /usr/include/c++/11/bits/postypes.h \
   /usr/include/c++/11/bits/predefined_ops.h \
   /usr/include/c++/11/bits/ptr_traits.h \
   /usr/include/c++/11/bits/range_access.h \
   /usr/include/c++/11/bits/ranges_base.h \
   /usr/include/c++/11/bits/ranges_cmp.h \
+  /usr/include/c++/11/bits/refwrap.h \
+  /usr/include/c++/11/bits/semaphore_base.h \
   /usr/include/c++/11/bits/specfun.h \
   /usr/include/c++/11/bits/std_abs.h \
+  /usr/include/c++/11/bits/std_mutex.h \
+  /usr/include/c++/11/bits/std_thread.h \
   /usr/include/c++/11/bits/stl_algo.h \
   /usr/include/c++/11/bits/stl_algobase.h \
   /usr/include/c++/11/bits/stl_bvector.h \
@@ -397,13 +414,16 @@ CMakeFiles/snake.dir/src/GraphPiksel.cpp.o: src/GraphPiksel.cpp \
   /usr/include/c++/11/bits/streambuf_iterator.h \
   /usr/include/c++/11/bits/string_view.tcc \
   /usr/include/c++/11/bits/stringfwd.h \
+  /usr/include/c++/11/bits/this_thread_sleep.h \
   /usr/include/c++/11/bits/uniform_int_dist.h \
+  /usr/include/c++/11/bits/unique_ptr.h \
   /usr/include/c++/11/bits/uses_allocator.h \
   /usr/include/c++/11/bits/vector.tcc \
   /usr/include/c++/11/cassert \
   /usr/include/c++/11/cctype \
   /usr/include/c++/11/cerrno \
   /usr/include/c++/11/cfloat \
+  /usr/include/c++/11/chrono \
   /usr/include/c++/11/climits \
   /usr/include/c++/11/clocale \
   /usr/include/c++/11/cmath \
@@ -413,6 +433,7 @@ CMakeFiles/snake.dir/src/GraphPiksel.cpp.o: src/GraphPiksel.cpp \
   /usr/include/c++/11/cstdint \
   /usr/include/c++/11/cstdio \
   /usr/include/c++/11/cstdlib \
+  /usr/include/c++/11/ctime \
   /usr/include/c++/11/cwchar \
   /usr/include/c++/11/cwctype \
   /usr/include/c++/11/debug/assertions.h \
@@ -435,15 +456,20 @@ CMakeFiles/snake.dir/src/GraphPiksel.cpp.o: src/GraphPiksel.cpp \
   /usr/include/c++/11/map \
   /usr/include/c++/11/new \
   /usr/include/c++/11/numbers \
+  /usr/include/c++/11/optional \
   /usr/include/c++/11/ostream \
   /usr/include/c++/11/pstl/pstl_config.h \
+  /usr/include/c++/11/ratio \
+  /usr/include/c++/11/semaphore \
   /usr/include/c++/11/stack \
   /usr/include/c++/11/stdexcept \
   /usr/include/c++/11/stdlib.h \
+  /usr/include/c++/11/stop_token \
   /usr/include/c++/11/streambuf \
   /usr/include/c++/11/string \
   /usr/include/c++/11/string_view \
   /usr/include/c++/11/system_error \
+  /usr/include/c++/11/thread \
   /usr/include/c++/11/tr1/bessel_function.tcc \
   /usr/include/c++/11/tr1/beta_function.tcc \
   /usr/include/c++/11/tr1/ell_integral.tcc \
@@ -468,31 +494,47 @@ CMakeFiles/snake.dir/src/GraphPiksel.cpp.o: src/GraphPiksel.cpp \
   /usr/include/features.h \
   /usr/include/inttypes.h \
   /usr/include/limits.h \
+  /usr/include/linux/close_range.h \
   /usr/include/linux/errno.h \
+  /usr/include/linux/ioctl.h \
   /usr/include/linux/limits.h \
   /usr/include/locale.h \
   /usr/include/math.h \
   /usr/include/pthread.h \
   /usr/include/sched.h \
+  /usr/include/semaphore.h \
   /usr/include/stdc-predef.h \
   /usr/include/stdint.h \
   /usr/include/stdio.h \
   /usr/include/stdlib.h \
+  /usr/include/syscall.h \
+  /usr/include/termios.h \
   /usr/include/time.h \
+  /usr/include/unistd.h \
   /usr/include/wchar.h \
   /usr/include/wctype.h \
   /usr/include/x86_64-linux-gnu/asm/errno.h \
+  /usr/include/x86_64-linux-gnu/asm/ioctl.h \
+  /usr/include/x86_64-linux-gnu/asm/ioctls.h \
+  /usr/include/x86_64-linux-gnu/asm/unistd.h \
+  /usr/include/x86_64-linux-gnu/asm/unistd_64.h \
   /usr/include/x86_64-linux-gnu/bits/atomic_wide_counter.h \
   /usr/include/x86_64-linux-gnu/bits/byteswap.h \
+  /usr/include/x86_64-linux-gnu/bits/confname.h \
   /usr/include/x86_64-linux-gnu/bits/cpu-set.h \
   /usr/include/x86_64-linux-gnu/bits/endian.h \
   /usr/include/x86_64-linux-gnu/bits/endianness.h \
+  /usr/include/x86_64-linux-gnu/bits/environments.h \
   /usr/include/x86_64-linux-gnu/bits/errno.h \
   /usr/include/x86_64-linux-gnu/bits/floatn-common.h \
   /usr/include/x86_64-linux-gnu/bits/floatn.h \
   /usr/include/x86_64-linux-gnu/bits/flt-eval-method.h \
   /usr/include/x86_64-linux-gnu/bits/fp-fast.h \
   /usr/include/x86_64-linux-gnu/bits/fp-logb.h \
+  /usr/include/x86_64-linux-gnu/bits/getopt_core.h \
+  /usr/include/x86_64-linux-gnu/bits/getopt_posix.h \
+  /usr/include/x86_64-linux-gnu/bits/ioctl-types.h \
+  /usr/include/x86_64-linux-gnu/bits/ioctls.h \
   /usr/include/x86_64-linux-gnu/bits/iscanonical.h \
   /usr/include/x86_64-linux-gnu/bits/libc-header-start.h \
   /usr/include/x86_64-linux-gnu/bits/libm-simd-decl-stubs.h \
@@ -505,11 +547,13 @@ CMakeFiles/snake.dir/src/GraphPiksel.cpp.o: src/GraphPiksel.cpp \
   /usr/include/x86_64-linux-gnu/bits/mathcalls.h \
   /usr/include/x86_64-linux-gnu/bits/posix1_lim.h \
   /usr/include/x86_64-linux-gnu/bits/posix2_lim.h \
+  /usr/include/x86_64-linux-gnu/bits/posix_opt.h \
   /usr/include/x86_64-linux-gnu/bits/pthread_stack_min-dynamic.h \
   /usr/include/x86_64-linux-gnu/bits/pthreadtypes-arch.h \
   /usr/include/x86_64-linux-gnu/bits/pthreadtypes.h \
   /usr/include/x86_64-linux-gnu/bits/sched.h \
   /usr/include/x86_64-linux-gnu/bits/select.h \
+  /usr/include/x86_64-linux-gnu/bits/semaphore.h \
   /usr/include/x86_64-linux-gnu/bits/setjmp.h \
   /usr/include/x86_64-linux-gnu/bits/stdint-intn.h \
   /usr/include/x86_64-linux-gnu/bits/stdint-uintn.h \
@@ -517,6 +561,17 @@ CMakeFiles/snake.dir/src/GraphPiksel.cpp.o: src/GraphPiksel.cpp \
   /usr/include/x86_64-linux-gnu/bits/stdlib-float.h \
   /usr/include/x86_64-linux-gnu/bits/struct_mutex.h \
   /usr/include/x86_64-linux-gnu/bits/struct_rwlock.h \
+  /usr/include/x86_64-linux-gnu/bits/syscall.h \
+  /usr/include/x86_64-linux-gnu/bits/termios-baud.h \
+  /usr/include/x86_64-linux-gnu/bits/termios-c_cc.h \
+  /usr/include/x86_64-linux-gnu/bits/termios-c_cflag.h \
+  /usr/include/x86_64-linux-gnu/bits/termios-c_iflag.h \
+  /usr/include/x86_64-linux-gnu/bits/termios-c_lflag.h \
+  /usr/include/x86_64-linux-gnu/bits/termios-c_oflag.h \
+  /usr/include/x86_64-linux-gnu/bits/termios-misc.h \
+  /usr/include/x86_64-linux-gnu/bits/termios-struct.h \
+  /usr/include/x86_64-linux-gnu/bits/termios-tcflow.h \
+  /usr/include/x86_64-linux-gnu/bits/termios.h \
   /usr/include/x86_64-linux-gnu/bits/thread-shared-types.h \
   /usr/include/x86_64-linux-gnu/bits/time.h \
   /usr/include/x86_64-linux-gnu/bits/time64.h \
@@ -550,6 +605,7 @@ CMakeFiles/snake.dir/src/GraphPiksel.cpp.o: src/GraphPiksel.cpp \
   /usr/include/x86_64-linux-gnu/bits/typesizes.h \
   /usr/include/x86_64-linux-gnu/bits/uintn-identity.h \
   /usr/include/x86_64-linux-gnu/bits/uio_lim.h \
+  /usr/include/x86_64-linux-gnu/bits/unistd_ext.h \
   /usr/include/x86_64-linux-gnu/bits/waitflags.h \
   /usr/include/x86_64-linux-gnu/bits/waitstatus.h \
   /usr/include/x86_64-linux-gnu/bits/wchar.h \
@@ -570,8 +626,12 @@ CMakeFiles/snake.dir/src/GraphPiksel.cpp.o: src/GraphPiksel.cpp \
   /usr/include/x86_64-linux-gnu/gnu/stubs-64.h \
   /usr/include/x86_64-linux-gnu/gnu/stubs.h \
   /usr/include/x86_64-linux-gnu/sys/cdefs.h \
+  /usr/include/x86_64-linux-gnu/sys/ioctl.h \
   /usr/include/x86_64-linux-gnu/sys/select.h \
   /usr/include/x86_64-linux-gnu/sys/single_threaded.h \
+  /usr/include/x86_64-linux-gnu/sys/syscall.h \
+  /usr/include/x86_64-linux-gnu/sys/time.h \
+  /usr/include/x86_64-linux-gnu/sys/ttydefaults.h \
   /usr/include/x86_64-linux-gnu/sys/types.h \
   /usr/lib/gcc/x86_64-linux-gnu/11/include/adxintrin.h \
   /usr/lib/gcc/x86_64-linux-gnu/11/include/amxbf16intrin.h \
@@ -1824,69 +1884,7 @@ CMakeFiles/snake.dir/src/main.cpp.o: src/main.cpp \
   /usr/lib/gcc/x86_64-linux-gnu/11/include/xtestintrin.h
 
 
-/usr/include/x86_64-linux-gnu/sys/time.h:
-
-/usr/include/x86_64-linux-gnu/bits/semaphore.h:
-
-/usr/include/x86_64-linux-gnu/asm/unistd.h:
-
-/usr/include/semaphore.h:
-
-/usr/include/c++/11/thread:
-
-/usr/include/c++/11/stop_token:
-
-/usr/include/c++/11/semaphore:
-
-/usr/include/c++/11/ctime:
-
-/usr/include/c++/11/bits/unique_ptr.h:
-
-/usr/include/c++/11/bits/atomic_wait.h:
-
-/usr/include/c++/11/bits/atomic_timed_wait.h:
-
-/usr/include/c++/11/bits/atomic_lockfree_defines.h:
-
-/usr/include/c++/11/bits/atomic_base.h:
-
-/usr/include/c++/11/atomic:
-
-/usr/include/x86_64-linux-gnu/bits/termios.h:
-
-/usr/include/x86_64-linux-gnu/bits/termios-tcflow.h:
-
-/usr/include/x86_64-linux-gnu/bits/termios-struct.h:
-
-/usr/include/x86_64-linux-gnu/bits/termios-misc.h:
-
-/usr/include/x86_64-linux-gnu/bits/termios-c_oflag.h:
-
-/usr/include/x86_64-linux-gnu/bits/termios-c_lflag.h:
-
-/usr/include/x86_64-linux-gnu/bits/termios-c_iflag.h:
-
-/usr/include/x86_64-linux-gnu/bits/posix_opt.h:
-
-/usr/include/x86_64-linux-gnu/bits/ioctl-types.h:
-
-/usr/include/x86_64-linux-gnu/bits/confname.h:
-
-/usr/include/linux/close_range.h:
-
-/usr/include/c++/11/optional:
-
-include/Snake.hpp:
-
-_deps/terminal_ctrl-src/include/terminal_ctrl/terminal_ctrl.hpp:
-
 src/GraphTerminal.cpp:
-
-src/Position.cpp:
-
-/usr/include/x86_64-linux-gnu/asm/ioctl.h:
-
-/usr/lib/gcc/x86_64-linux-gnu/11/include/xsaveintrin.h:
 
 /usr/lib/gcc/x86_64-linux-gnu/11/include/xmmintrin.h:
 
@@ -1908,10 +1906,6 @@ src/Position.cpp:
 
 /usr/lib/gcc/x86_64-linux-gnu/11/include/serializeintrin.h:
 
-/usr/include/x86_64-linux-gnu/bits/termios-c_cflag.h:
-
-/usr/lib/gcc/x86_64-linux-gnu/11/include/popcntintrin.h:
-
 /usr/lib/gcc/x86_64-linux-gnu/11/include/pmmintrin.h:
 
 /usr/lib/gcc/x86_64-linux-gnu/11/include/pkuintrin.h:
@@ -1926,10 +1920,6 @@ src/Position.cpp:
 
 /usr/lib/gcc/x86_64-linux-gnu/11/include/immintrin.h:
 
-/usr/include/x86_64-linux-gnu/asm/unistd_64.h:
-
-/usr/lib/gcc/x86_64-linux-gnu/11/include/ia32intrin.h:
-
 /usr/lib/gcc/x86_64-linux-gnu/11/include/hresetintrin.h:
 
 /usr/lib/gcc/x86_64-linux-gnu/11/include/fmaintrin.h:
@@ -1940,10 +1930,6 @@ src/Position.cpp:
 
 /usr/lib/gcc/x86_64-linux-gnu/11/include/emmintrin.h:
 
-/usr/include/x86_64-linux-gnu/bits/getopt_posix.h:
-
-/usr/lib/gcc/x86_64-linux-gnu/11/include/clzerointrin.h:
-
 /usr/lib/gcc/x86_64-linux-gnu/11/include/clwbintrin.h:
 
 /usr/lib/gcc/x86_64-linux-gnu/11/include/bmiintrin.h:
@@ -1953,10 +1939,6 @@ src/Position.cpp:
 /usr/lib/gcc/x86_64-linux-gnu/11/include/avxvnniintrin.h:
 
 /usr/lib/gcc/x86_64-linux-gnu/11/include/avxintrin.h:
-
-/usr/include/x86_64-linux-gnu/asm/ioctls.h:
-
-/usr/lib/gcc/x86_64-linux-gnu/11/include/avx512vpopcntdqintrin.h:
 
 /usr/lib/gcc/x86_64-linux-gnu/11/include/avx512vp2intersectvlintrin.h:
 
@@ -1972,10 +1954,6 @@ src/Position.cpp:
 
 /usr/lib/gcc/x86_64-linux-gnu/11/include/avx512vbmiintrin.h:
 
-/usr/include/x86_64-linux-gnu/sys/syscall.h:
-
-/usr/lib/gcc/x86_64-linux-gnu/11/include/avx512vbmi2vlintrin.h:
-
 /usr/lib/gcc/x86_64-linux-gnu/11/include/avx512pfintrin.h:
 
 /usr/lib/gcc/x86_64-linux-gnu/11/include/avx512ifmaintrin.h:
@@ -1990,15 +1968,39 @@ src/Position.cpp:
 
 /usr/lib/gcc/x86_64-linux-gnu/11/include/amxtileintrin.h:
 
-/usr/include/syscall.h:
-
-/usr/lib/gcc/x86_64-linux-gnu/11/include/amxint8intrin.h:
-
 /usr/lib/gcc/x86_64-linux-gnu/11/include/amxbf16intrin.h:
 
 /usr/lib/gcc/x86_64-linux-gnu/11/include/adxintrin.h:
 
+/usr/include/x86_64-linux-gnu/sys/time.h:
+
+/usr/lib/gcc/x86_64-linux-gnu/11/include/avx512vbmi2vlintrin.h:
+
+/usr/include/x86_64-linux-gnu/sys/syscall.h:
+
 /usr/include/x86_64-linux-gnu/bits/xopen_lim.h:
+
+/usr/include/x86_64-linux-gnu/bits/termios.h:
+
+/usr/include/x86_64-linux-gnu/bits/termios-tcflow.h:
+
+/usr/include/x86_64-linux-gnu/bits/termios-struct.h:
+
+/usr/include/x86_64-linux-gnu/bits/termios-misc.h:
+
+/usr/include/x86_64-linux-gnu/bits/termios-c_oflag.h:
+
+/usr/include/x86_64-linux-gnu/bits/termios-c_lflag.h:
+
+/usr/include/x86_64-linux-gnu/bits/termios-c_iflag.h:
+
+/usr/lib/gcc/x86_64-linux-gnu/11/include/popcntintrin.h:
+
+/usr/include/x86_64-linux-gnu/bits/termios-c_cflag.h:
+
+/usr/include/x86_64-linux-gnu/bits/semaphore.h:
+
+/usr/include/x86_64-linux-gnu/bits/posix_opt.h:
 
 /usr/include/x86_64-linux-gnu/bits/posix2_lim.h:
 
@@ -2020,6 +2022,38 @@ src/Position.cpp:
 
 /usr/include/x86_64-linux-gnu/bits/iscanonical.h:
 
+/usr/include/x86_64-linux-gnu/bits/ioctl-types.h:
+
+/usr/lib/gcc/x86_64-linux-gnu/11/include/clzerointrin.h:
+
+/usr/include/x86_64-linux-gnu/bits/getopt_posix.h:
+
+/usr/include/x86_64-linux-gnu/bits/confname.h:
+
+/usr/lib/gcc/x86_64-linux-gnu/11/include/ia32intrin.h:
+
+/usr/include/x86_64-linux-gnu/asm/unistd_64.h:
+
+/usr/include/x86_64-linux-gnu/asm/unistd.h:
+
+/usr/lib/gcc/x86_64-linux-gnu/11/include/avx512vpopcntdqintrin.h:
+
+/usr/include/x86_64-linux-gnu/asm/ioctls.h:
+
+src/Position.cpp:
+
+/usr/lib/gcc/x86_64-linux-gnu/11/include/xsaveintrin.h:
+
+/usr/include/x86_64-linux-gnu/asm/ioctl.h:
+
+/usr/lib/gcc/x86_64-linux-gnu/11/include/amxint8intrin.h:
+
+/usr/include/syscall.h:
+
+/usr/include/semaphore.h:
+
+/usr/include/linux/close_range.h:
+
 /usr/include/inttypes.h:
 
 /usr/include/c++/11/utility:
@@ -2038,21 +2072,49 @@ src/Position.cpp:
 
 /usr/include/c++/11/tr1/gamma.tcc:
 
-/usr/include/c++/11/bits/std_thread.h:
-
-/usr/include/c++/11/tr1/exp_integral.tcc:
-
 /usr/include/c++/11/tr1/beta_function.tcc:
+
+/usr/include/c++/11/thread:
+
+/usr/include/c++/11/stop_token:
 
 /usr/include/c++/11/stdlib.h:
 
 /usr/include/c++/11/stack:
 
+/usr/include/c++/11/semaphore:
+
+/usr/include/c++/11/optional:
+
 /usr/include/c++/11/map:
 
 /usr/include/c++/11/ext/aligned_buffer.h:
 
+/usr/include/c++/11/ctime:
+
 /usr/include/c++/11/cstddef:
+
+/usr/include/c++/11/climits:
+
+/usr/include/c++/11/cassert:
+
+/usr/include/c++/11/bits/unique_ptr.h:
+
+/usr/include/c++/11/bits/stl_tree.h:
+
+/usr/include/c++/11/bits/stl_stack.h:
+
+/usr/include/c++/11/bits/stl_map.h:
+
+/usr/include/c++/11/bits/stl_deque.h:
+
+/usr/include/c++/11/tr1/exp_integral.tcc:
+
+/usr/include/c++/11/bits/std_thread.h:
+
+/usr/include/c++/11/bits/stl_multimap.h:
+
+/usr/include/c++/11/bits/semaphore_base.h:
 
 /usr/include/x86_64-linux-gnu/bits/types/locale_t.h:
 
@@ -2069,10 +2131,6 @@ src/Position.cpp:
 /usr/include/termios.h:
 
 /usr/include/x86_64-linux-gnu/bits/endianness.h:
-
-/usr/include/asm-generic/ioctls.h:
-
-/usr/include/c++/11/backward/binders.h:
 
 /usr/include/linux/limits.h:
 
@@ -2136,6 +2194,12 @@ lib/piksel/lib/glm/glm/mat3x3.hpp:
 
 /usr/lib/gcc/x86_64-linux-gnu/11/include/stdint.h:
 
+/usr/include/c++/11/bits/uses_allocator.h:
+
+/usr/include/wctype.h:
+
+lib/piksel/lib/glm/glm/detail/type_vec3.inl:
+
 /usr/include/c++/11/bits/basic_string.tcc:
 
 /usr/include/stdc-predef.h:
@@ -2163,6 +2227,10 @@ lib/piksel/lib/glm/glm/detail/type_vec4.inl:
 /usr/include/c++/11/bits/algorithmfwd.h:
 
 /usr/include/c++/11/bits/locale_facets.h:
+
+/usr/include/c++/11/cfloat:
+
+/usr/include/endian.h:
 
 /usr/include/c++/11/bits/ptr_traits.h:
 
@@ -2248,8 +2316,6 @@ include/Apple.hpp:
 
 /usr/include/sched.h:
 
-/usr/include/c++/11/bits/stl_stack.h:
-
 /usr/lib/gcc/x86_64-linux-gnu/11/include/x86gprintrin.h:
 
 /usr/include/c++/11/bits/locale_classes.h:
@@ -2257,6 +2323,12 @@ include/Apple.hpp:
 /usr/include/c++/11/compare:
 
 /usr/include/c++/11/cwchar:
+
+/usr/include/x86_64-linux-gnu/bits/termios-c_cc.h:
+
+/usr/include/c++/11/bits/stl_relops.h:
+
+lib/piksel/lib/glm/glm/detail/func_packing_simd.inl:
 
 /usr/include/c++/11/typeinfo:
 
@@ -2336,15 +2408,15 @@ lib/piksel/lib/glm/glm/detail/type_mat3x3.hpp:
 
 /usr/include/c++/11/bits/allocator.h:
 
-include/GraphTerminal.hpp:
-
-lib/piksel/lib/glm/glm/detail/func_exponential_simd.inl:
-
 /usr/include/x86_64-linux-gnu/bits/types/__locale_t.h:
 
 /usr/include/c++/11/bits/stl_iterator_base_funcs.h:
 
 /usr/include/c++/11/bits/nested_exception.h:
+
+/usr/include/c++/11/bits/specfun.h:
+
+/usr/include/x86_64-linux-gnu/c++/11/bits/ctype_base.h:
 
 /usr/include/x86_64-linux-gnu/bits/environments.h:
 
@@ -2375,10 +2447,6 @@ lib/piksel/lib/glm/glm/detail/func_exponential.hpp:
 /usr/lib/gcc/x86_64-linux-gnu/11/include/clflushoptintrin.h:
 
 /usr/include/c++/11/bits/postypes.h:
-
-/usr/include/c++/11/bits/semaphore_base.h:
-
-/usr/include/c++/11/bits/stl_multimap.h:
 
 /usr/lib/gcc/x86_64-linux-gnu/11/include/prfchwintrin.h:
 
@@ -2422,17 +2490,13 @@ lib/piksel/src/piksel/shader.hpp:
 
 /usr/include/c++/11/array:
 
-/usr/include/c++/11/bits/enable_special_members.h:
-
-lib/piksel/lib/glm/glm/detail/_vectorize.hpp:
+/usr/include/c++/11/bits/atomic_lockfree_defines.h:
 
 /usr/include/c++/11/bits/ostream.tcc:
 
 /usr/lib/gcc/x86_64-linux-gnu/11/include/avx512bwintrin.h:
 
 /usr/include/x86_64-linux-gnu/bits/types/__FILE.h:
-
-/usr/include/c++/11/bits/stl_tree.h:
 
 /usr/include/errno.h:
 
@@ -2450,9 +2514,9 @@ lib/piksel/lib/glm/glm/detail/type_mat3x4.hpp:
 
 /usr/include/c++/11/numbers:
 
-/usr/include/c++/11/bits/this_thread_sleep.h:
-
 /usr/lib/gcc/x86_64-linux-gnu/11/include/avx512vnniintrin.h:
+
+/usr/include/c++/11/bits/this_thread_sleep.h:
 
 /usr/include/c++/11/exception:
 
@@ -2476,9 +2540,9 @@ lib/piksel/src/piksel/font.hpp:
 
 /usr/include/c++/11/bits/stl_function.h:
 
-/usr/include/asm-generic/ioctl.h:
-
 /usr/include/x86_64-linux-gnu/bits/timesize.h:
+
+/usr/include/asm-generic/ioctl.h:
 
 /usr/include/c++/11/bits/stl_vector.h:
 
@@ -2501,10 +2565,6 @@ lib/piksel/lib/glm/glm/detail/type_mat4x3.inl:
 /usr/include/x86_64-linux-gnu/bits/types/__sigset_t.h:
 
 include/GraphPiksel.hpp:
-
-/usr/include/endian.h:
-
-/usr/include/c++/11/cfloat:
 
 /usr/include/c++/11/string_view:
 
@@ -2580,12 +2640,6 @@ lib/piksel/lib/msdfgen/msdfgen/core/Shape.h:
 
 /usr/include/x86_64-linux-gnu/c++/11/bits/c++config.h:
 
-/usr/include/wctype.h:
-
-lib/piksel/lib/glm/glm/detail/type_vec3.inl:
-
-/usr/include/c++/11/bits/uses_allocator.h:
-
 /usr/include/x86_64-linux-gnu/c++/11/bits/cpu_defines.h:
 
 /usr/include/x86_64-linux-gnu/c++/11/bits/error_constants.h:
@@ -2623,6 +2677,16 @@ lib/piksel/lib/msdfgen/msdfgen/core/SignedDistance.h:
 lib/piksel/lib/glm/glm/detail/type_mat3x2.hpp:
 
 lib/piksel/lib/glm/glm/vector_relational.hpp:
+
+_deps/terminal_ctrl-src/include/terminal_ctrl/terminal_ctrl.hpp:
+
+lib/piksel/lib/glm/glm/detail/func_exponential_simd.inl:
+
+include/GraphTerminal.hpp:
+
+lib/piksel/src/piksel/image.hpp:
+
+include/Snake.hpp:
 
 lib/piksel/lib/glad/include/KHR/khrplatform.h:
 
@@ -2714,8 +2778,6 @@ lib/piksel/lib/glm/glm/detail/type_mat3x4.inl:
 
 lib/piksel/lib/glm/glm/detail/type_mat4x3.hpp:
 
-/usr/include/c++/11/cassert:
-
 lib/piksel/lib/glm/glm/detail/type_vec2.hpp:
 
 include/Position.hpp:
@@ -2754,10 +2816,6 @@ lib/piksel/lib/glm/glm/mat4x3.hpp:
 
 lib/piksel/lib/glm/glm/vec2.hpp:
 
-/usr/include/x86_64-linux-gnu/c++/11/bits/ctype_base.h:
-
-/usr/include/c++/11/bits/specfun.h:
-
 lib/piksel/lib/glm/glm/vec3.hpp:
 
 /usr/include/c++/11/bits/refwrap.h:
@@ -2783,8 +2841,6 @@ lib/piksel/lib/glm/glm/detail/func_packing.hpp:
 /usr/include/c++/11/cctype:
 
 lib/piksel/lib/glm/glm/detail/func_packing.inl:
-
-lib/piksel/src/piksel/image.hpp:
 
 src/Snake.cpp:
 
@@ -2834,8 +2890,6 @@ lib/piksel/lib/glm/glm/detail/setup.hpp:
 
 lib/piksel/lib/glm/glm/trigonometric.hpp:
 
-/usr/include/c++/11/climits:
-
 lib/piksel/lib/msdfgen/msdfgen/core/Contour.h:
 
 lib/piksel/lib/msdfgen/msdfgen/core/EdgeHolder.h:
@@ -2862,16 +2916,22 @@ lib/piksel/src/piksel/shape.hpp:
 
 lib/piksel/src/piksel/state.hpp:
 
+/usr/include/c++/11/backward/binders.h:
+
+/usr/include/asm-generic/ioctls.h:
+
 /usr/include/x86_64-linux-gnu/bits/types/struct_itimerspec.h:
 
 /usr/include/assert.h:
 
-/usr/include/c++/11/bits/stl_deque.h:
+/usr/include/c++/11/atomic:
 
-/usr/include/c++/11/bits/stl_map.h:
+/usr/include/c++/11/bits/atomic_base.h:
 
-/usr/include/x86_64-linux-gnu/bits/termios-c_cc.h:
+/usr/include/c++/11/bits/atomic_timed_wait.h:
 
-lib/piksel/lib/glm/glm/detail/func_packing_simd.inl:
+/usr/include/c++/11/bits/atomic_wait.h:
 
-/usr/include/c++/11/bits/stl_relops.h:
+lib/piksel/lib/glm/glm/detail/_vectorize.hpp:
+
+/usr/include/c++/11/bits/enable_special_members.h:
