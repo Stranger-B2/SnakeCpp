@@ -16,7 +16,7 @@
 int main(){
     std::srand(std::time(nullptr));
     
-    Position sizeGame = newPos(20,20);
+    Position sizeGame = newPos(20,10);
     Snake s = initSnake(sizeGame,3);
     std::vector<Position> apples ={};
     spawn_food(s.body, sizeGame, apples);
@@ -26,9 +26,12 @@ int main(){
         App app;
         app.sizeGame = sizeGame;
         app.s = s;
+        app.PastTail = newPos(s.body.back().x,s.body.back().y-1);
         app.apples = apples;
-        app.running = true;
+        app.time0 = std::chrono::steady_clock::now();
+        app.timer = 0;
         app.input = s.direction;
+        app.State = 1;
         app.start();
     }
     

@@ -1,6 +1,6 @@
 #pragma once
 
-//#include <iostream>
+#include <iostream>
 #include <vector>
 //#include <array>
 #include <cstdlib>
@@ -10,25 +10,31 @@
 
 #include <piksel/baseapp.hpp>
 
-
+#include <chrono>
+#include <ctime>
 #include <thread>
 
 class App : public piksel::BaseApp {
 public:
     Position sizeGame;
     Snake s;
+    Position PastTail;
     std::vector<Position> apples;
-    bool running;
+    std::chrono::steady_clock::time_point time0;
+    int timer;
     Direction input;
-
-    App() : piksel::BaseApp(640, 480) {}
+    int State;
+    
+    App() : piksel::BaseApp(600, 600) {}
     void setup();
 
     void windowsizes(piksel::Graphics& g, float& x0, float& y0, float& size);
     void drawWall(piksel::Graphics& g);
     void drawApple(piksel::Graphics& g);
-    void drawSnake(piksel::Graphics& g);
-    void drawGame(piksel::Graphics& g);
+    void drawSnakePart(piksel::Graphics& g, int x0, int y0, Snake s, int size, int i, float animation);
+    void drawSnake(piksel::Graphics& g, float animation);
+    void drawGame(piksel::Graphics& g, float animation);
+    void keyPressed(int key);
     bool tempoMain(piksel::Graphics& g);
 
     void draw(piksel::Graphics& g);
