@@ -16,12 +16,14 @@ int main(){
     std::srand(std::time(nullptr));
     Position sizeGame = newPos(10,10);
     int sizeSnake = 3;
+    int nbApples = 1;
 
-    menuChoice(sizeGame, sizeSnake);
+    menuChoice(sizeGame, nbApples, sizeSnake);
 
     Snake s = initSnake(sizeGame, sizeSnake);
     std::vector<Position> apples ={};
-    spawn_food(s.body, sizeGame, apples);
+    for(int i = 0; i < nbApples; i++)
+        spawn_food(s.body, sizeGame, apples);
 
     terminal_ctrl::RawModeGuard raw_mode {};
     showStart(); 
@@ -31,7 +33,7 @@ int main(){
 
     while (running) {       
          // Simule une frame avec une pause: ajustez la durée pour changer la vitesse du jeu
-        std::this_thread::sleep_for(std::chrono::milliseconds(100));
+        std::this_thread::sleep_for(std::chrono::milliseconds(500));
 
         running = emptyControl(input);
 

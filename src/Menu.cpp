@@ -36,11 +36,11 @@ int questionInt(std::string phrase, int min){//probleme plateau 5 5
     return x;
 }
 
-void menuChoice(Position& sizeGame, int sizeSnake){
+void menuChoice(Position& sizeGame, int& apples, int sizeSnake){
     std::string forme = question("quelle est la forme du plateau? \nc pour carré \nf pour fin \nl pour large \np pour personalisé\n ",{"c", "f", "l", "p"});
     if (forme == "p"){
         sizeGame.x = questionInt("quelle est la largeur du plateau?\n", 0);
-        sizeGame.y = questionInt("quelle est la hauteur du plateau?\n", sizeSnake + 1);
+        sizeGame.y = questionInt("quelle est la hauteur du plateau?\n", sizeSnake + apples);
     }else{
         std::string size = question("quelle est la taille du plateau? \np pour petit \nm pour moyen  \ng pour grand \n ",{"p", "m", "g"});
         switch(forme[0]){
