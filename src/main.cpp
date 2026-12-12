@@ -7,6 +7,7 @@
 
 #include "GraphTerminal.hpp"
 #include "GraphPiksel.hpp"
+#include "Menu.hpp"
 
 #include <chrono>
 #include <thread>
@@ -16,8 +17,11 @@
 int main(){
     std::srand(std::time(nullptr));
     
-    Position sizeGame = newPos(20,10);
-    Snake s = initSnake(sizeGame,3);
+    Position sizeGame = newPos(10,10);
+    int sizeSnake = 3;
+    menuChoice(sizeGame, sizeSnake);
+
+    Snake s = initSnake(sizeGame, sizeSnake);
     std::vector<Position> apples ={};
     spawn_food(s.body, sizeGame, apples);
     bool terminalMode = false;

@@ -1,6 +1,6 @@
 #include "GraphPiksel.hpp"
 
-#define FPS 0.5f
+#define FPS 0.1f
 
 void App::setup() {
     // load fonts and images here
@@ -52,11 +52,11 @@ void App::drawApple(piksel::Graphics& g){
 }
 
 void App::drawSnakePart(piksel::Graphics& g, int x0, int y0, Snake s, int size, int i, float animation){
-    std::cout << s.body[i].x * animation  << " << " << s.body[i].y * animation  << std::endl;
-    g.ellipse(      /*x0 + size/2.0f + size * s.body[i].x,  */x0 + size/2.0f + size * (s.body[i].x + (s.body[i+1].x - s.body[i].x) * (1.0-animation)), 
-                    /*y0 + size/2.0f + size * s.body[i].y,  */y0 + size/2.0f + size * (s.body[i].y + (s.body[i+1].y - s.body[i].y) * (1.0-animation)),
-                    (size-i>0)?size-i:1,
-                    (size-i>0)?size-i:1);
+    //t << s.body[i].x * animation  << " << " << s.body[i].y * animation  << std::endl;
+    g.ellipse(  /*x0 + size/2.0f + size * s.body[i].x,  */x0 + size/2.0f + size * (s.body[i].x + (s.body[i+1].x - s.body[i].x) * (1.0-animation)), 
+                /*y0 + size/2.0f + size * s.body[i].y,  */y0 + size/2.0f + size * (s.body[i].y + (s.body[i+1].y - s.body[i].y) * (1.0-animation)),
+                (size-i>0)?size-i:1,
+                (size-i>0)?size-i:1);
 }
 void App::drawSnake(piksel::Graphics& g, float animation){
     float x0;   float y0;   float size;
@@ -67,7 +67,10 @@ void App::drawSnake(piksel::Graphics& g, float animation){
     for (; i < s.body.size()-1; i++){
         drawSnakePart(g, x0, y0, s, size, i, animation);
     }
-    //drawSnakePart(g, x0, y0, s, size, i, animation);          rajouter avec tailPast
+    g.ellipse(  x0 + size/2.0f + size * (s.body[i].x + (PastTail.x - s.body[i].x) * (1.0-animation)), 
+                y0 + size/2.0f + size * (s.body[i].y + (PastTail.y - s.body[i].y) * (1.0-animation)),
+                (size-i>0)?size-i:1,
+                (size-i>0)?size-i:1);
 }
 
 void App::drawGame(piksel::Graphics& g, float animation) {
@@ -79,7 +82,7 @@ void App::drawGame(piksel::Graphics& g, float animation) {
 }
 
 void App::keyPressed(int key){
-    std::cout << key <<std::endl;
+   // t << key <<std::endl;
     if (key == 256) {
         endGame();
     }
@@ -100,7 +103,7 @@ void App::keyPressed(int key){
 bool App::tempoMain(piksel::Graphics& g){    
      // Simule une frame avec une pause: ajustez la durée pour changer la vitesse du jeu
     direcChange(s, input);
-    
+    PastTail = s.body.back();
     return moveSnake(s, sizeGame, apples);
 }
 
@@ -109,12 +112,12 @@ void App::draw(piksel::Graphics& g) {
         std::chrono::steady_clock::time_point timestamp = std::chrono::steady_clock::now();
         int tmp = (std::chrono::duration_cast<std::chrono::milliseconds>(timestamp-time0)).count();
         if((int)(tmp/(FPS*1000)) > timer){
-            //std::cout<< (int)(tmp/(FPS*1000)) <<std::endl;
+            //t<< (int)(tmp/(FPS*1000)) <<std::endl;
             timer = (int)(tmp/(FPS*1000));
             if (!tempoMain(g))
                 endGame();
         }
-        //std::cout<< tmp/(FPS*1000)*FPS <<" <"<< (int)(tmp/(FPS*1000))*FPS <<std::endl;
+        //t<< tmp/(FPS*1000)*FPS <<" <"<< (int)(tmp/(FPS*1000))*FPS <<std::endl;
         drawGame(g,(tmp/(FPS*1000)*FPS - (int)(tmp/(FPS*1000))*FPS)/FPS) ;
     }
 }

@@ -15,7 +15,7 @@ FetchContent_MakeAvailable(terminal_ctrl)
 
 add_subdirectory(lib/piksel)
 
-add_executable(snake src/main.cpp src/Position.cpp src/Snake.cpp src/Apple.cpp src/GraphTerminal.cpp src/GraphPiksel.cpp)
+add_executable(snake src/main.cpp src/Position.cpp src/Snake.cpp src/Apple.cpp src/GraphTerminal.cpp src/GraphPiksel.cpp src/Menu.cpp)
 target_compile_features(snake PRIVATE cxx_std_20)
 target_include_directories(snake
     PUBLIC src
