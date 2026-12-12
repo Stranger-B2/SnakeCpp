@@ -15,11 +15,13 @@
 int main(){
     std::srand(std::time(nullptr));
     Position sizeGame = newPos(10,10);
-    Snake s = initSnake(sizeGame,3);
+    int sizeSnake = 3;
+
+    menuChoice(sizeGame, sizeSnake);
+
+    Snake s = initSnake(sizeGame, sizeSnake);
     std::vector<Position> apples ={};
     spawn_food(s.body, sizeGame, apples);
-
-    menuChoice(sizeGame);
 
     terminal_ctrl::RawModeGuard raw_mode {};
     showStart(); 

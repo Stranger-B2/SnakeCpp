@@ -22,56 +22,76 @@ std::string question(std::string phrase, std::vector<std::string> list){
     return x;
 }
 
-int questionInt(std::string phrase){//probleme plateau 5 5
-    int x = 1;
+int questionInt(std::string phrase, int min){//probleme plateau 5 5
+    int x = min+1;
     do{
-        if(std::cin.fail() || x <= 0){
+        if(std::cin.fail() || x <= min){
             std::cout << "Saisie invalide" << std::endl;
             std::cin.clear();
             std::cin.ignore(255, '\n');
         }
         std::cout << phrase;
         std::cin >> x;
-    }while(std::cin.fail() || x <= 0);
+    }while(std::cin.fail() || x <= min);
     return x;
 }
 
-void menuChoice(Position& sizeGame){
-    std::string forme = question("quelle est la forme du plateau? (c pour carré, f pour fin, l pour large, p pour personalisé): ",{"c", "f", "l", "p"});
+void menuChoice(Position& sizeGame, int sizeSnake){
+    std::string forme = question("quelle est la forme du plateau? \nc pour carré \nf pour fin \nl pour large \np pour personalisé\n ",{"c", "f", "l", "p"});
     if (forme == "p"){
-        sizeGame.x = questionInt("quelle est la largeur du plateau?\n");
-        sizeGame.y = questionInt("quelle est la hauteur du plateau?\n");
+        sizeGame.x = questionInt("quelle est la largeur du plateau?\n", 0);
+        sizeGame.y = questionInt("quelle est la hauteur du plateau?\n", sizeSnake + 1);
     }else{
-        std::string size = question("quelle est la taille du plateau?\n (p pour petit, m pour moyen ou g pour grand):",{"p", "m", "g"});
-        /*switch(forme){
-            case "f":
-                switch(forme){
-                    case "g":
-                        sizeGame.x =;
-                        sizeGame.y =; 
+        std::string size = question("quelle est la taille du plateau? \np pour petit \nm pour moyen  \ng pour grand \n ",{"p", "m", "g"});
+        switch(forme[0]){
+            case 'f':
+                switch(size[0]){
+                    case 'g':
+                        sizeGame.x =15;
+                        sizeGame.y =20; 
                         break;
-                    case "m":
+                    case 'm':
+                        sizeGame.x =10;
+                        sizeGame.y =15; 
                         break;
                     default:
+                        sizeGame.x =5;
+                        sizeGame.y =10; 
+                        break;
                 }
                 break;
-            case "l":
-                switch(forme){
-                    case "g":
+            case 'l':
+                switch(size[0]){
+                    case 'g':
+                        sizeGame.x =20;
+                        sizeGame.y =15; 
                         break;
-                    case "m":
+                    case 'm':
+                        sizeGame.x =15;
+                        sizeGame.y =10; 
                         break;
                     default:
+                        sizeGame.x =10;
+                        sizeGame.y =5; 
+                        break;
                 }
                 break;
             default:
-                switch(forme){
-                    case "g":
+                switch(size[0]){
+                    case 'g':
+                        sizeGame.x =20;
+                        sizeGame.y =20; 
                         break;
-                    case "m":
+                    case 'm':
+                        sizeGame.x =10;
+                        sizeGame.y =10; 
                         break;
                     default:
+                        sizeGame.x =5;
+                        sizeGame.y =5; 
+                        break;
                 }
-        }*/
+                break;
+        }
     }
 }
