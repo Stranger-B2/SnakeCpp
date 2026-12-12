@@ -5,6 +5,7 @@
 #include "../include/Snake.hpp"
 #include "../include/Apple.hpp"
 #include "../include/GraphTerminal.hpp"
+#include "../include/Menu.hpp"
 
 #include <chrono>
 #include <thread>
@@ -13,10 +14,12 @@
 
 int main(){
     std::srand(std::time(nullptr));
-    Position sizeGame = newPos(5,15);
+    Position sizeGame = newPos(10,10);
     Snake s = initSnake(sizeGame,3);
     std::vector<Position> apples ={};
     spawn_food(s.body, sizeGame, apples);
+
+    menuChoice(sizeGame);
 
     terminal_ctrl::RawModeGuard raw_mode {};
     showStart(); 
@@ -36,7 +39,6 @@ int main(){
         running = running && moveSnake(s, sizeGame, apples);
         drawTerminal(sizeGame, s.body, apples);
     
-        std::cout << "Snake template\n";
         std::cout << "Appuyez sur Echap pour quitter\n";
     }
     showEnd();

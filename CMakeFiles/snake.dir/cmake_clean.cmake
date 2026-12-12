@@ -3,6 +3,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/snake.dir/src/Apple.cpp.o.d"
   "CMakeFiles/snake.dir/src/GraphTerminal.cpp.o"
   "CMakeFiles/snake.dir/src/GraphTerminal.cpp.o.d"
+  "CMakeFiles/snake.dir/src/Menu.cpp.o"
+  "CMakeFiles/snake.dir/src/Menu.cpp.o.d"
   "CMakeFiles/snake.dir/src/Position.cpp.o"
   "CMakeFiles/snake.dir/src/Position.cpp.o.d"
   "CMakeFiles/snake.dir/src/Snake.cpp.o"
