@@ -10,7 +10,22 @@ void endGame(){
     std::exit(0);
 }
 
-void App::windowsizes(piksel::Graphics& g, float& x0, float& y0, float& size){
+void App::death(){
+    State = END;
+    input = DOWN;
+    //std::exit(0);
+}
+
+void App::init(){
+    s = initSnake(sizeGame, 3);
+    PastTail = newPos(s.body.back().x,s.body.back().y-1);
+    apples = {};
+    spawn_food(s.body, sizeGame, apples);
+    time0 = std::chrono::steady_clock::now();
+    timer = 0;
+    input = s.direction;
+}
+void App::windowsizes(float& x0, float& y0, float& size){
     if(sizeGame.x>sizeGame.y){
         size = width/(sizeGame.x *1.0f);
     }else{        
@@ -27,7 +42,7 @@ void App::drawWall(piksel::Graphics& g){
     //float halfX = sizeGame.x*(width * 4 / 6.0f);
     //float halfY = sizeGame.y*(height * 4 / 6.0f);
     float x0;   float y0;   float size;
-    windowsizes(g, x0, y0, size);
+    windowsizes( x0, y0, size);
 
     g.fill(glm::vec4(0.5f, 0.9f, 0.5f, 1.0f));
     //g.rect(x - halfX/2.0f, y - halfY/2.0f, halfX, halfY);
@@ -40,7 +55,7 @@ void App::drawWall(piksel::Graphics& g){
 
 void App::drawApple(piksel::Graphics& g){
     float x0;   float y0;   float size;
-    windowsizes(g, x0, y0, size);
+    windowsizes( x0, y0, size);
 
     g.fill(glm::vec4(0.8f, 0.2f, 0.2f, 1.0f));
     for (int i = 0; i < apples.size(); i++){
@@ -60,7 +75,7 @@ void App::drawSnakePart(piksel::Graphics& g, int x0, int y0, Snake s, int size, 
 }
 void App::drawSnake(piksel::Graphics& g, float animation){
     float x0;   float y0;   float size;
-    windowsizes(g, x0, y0, size);
+    windowsizes(x0, y0, size);
 
     g.fill(glm::vec4(0.2f, 0.2f, 0.2f, 1.0f));
     int i = 0;
@@ -79,6 +94,74 @@ void App::drawGame(piksel::Graphics& g, float animation) {
     drawWall(g);
     drawApple(g);
     drawSnake(g, animation);
+}
+
+void App::drawEndGame(piksel::Graphics& g){
+    g.background(glm::vec4(0.4f, 0.4f, 0.7f, 1.0f));
+
+    g.fill(glm::vec4(0.7f, 0.4f, 0.4f, 1.0f));
+    //g.rect(x - halfX/2.0f, y - halfY/2.0f, halfX, halfY);
+
+    g.rect( 0,
+            0,
+            width/2,
+            height);
+
+    float taille = width/20.0f;
+    g.fill(glm::vec4(0, 0, 0, 1.0f));
+    g.textSize(taille);
+    g.text(" votre score est : " + std::to_string(s.score), width/10.0f, height/2.0f - 2*taille);
+    g.text("pour fermer le jeu \naller a gauche\n\n      pour continuer \n     aller a droite", width/5.0f, height/2.0f + 2*taille);
+}
+
+void App::drawFormeChoice(piksel::Graphics& g){
+    g.background(glm::vec4(0.4f, 0.4f, 0.7f, 1.0f));
+
+    g.fill(glm::vec4(0.7f, 0.4f, 0.4f, 1.0f));
+    //g.rect(x - halfX/2.0f, y - halfY/2.0f, halfX, halfY);
+
+    g.rect( 0,
+            0,
+            width/2,
+            height);
+
+    g.fill(glm::vec4(0.4f, 0.7f, 0.4f, 1.0f));
+    //g.rect(x - halfX/2.0f, y - halfY/2.0f, halfX, halfY);
+
+    g.rect( 0,
+            0,
+            width,
+            height/3);
+
+    float taille = width/20.0f;
+    g.fill(glm::vec4(0, 0, 0, 1.0f));
+    g.textSize(taille);
+    g.text("        Pour un plateau carre\n              aller en haut\n\n\n   Choisissez la forme du plateau : \n\n\n   pour un plateau large \n   aller a gauche\n\n                 pour un plateau fin \n                        aller a droite", 0, height/5.0f);
+}
+
+void App::drawSizeChoice(piksel::Graphics& g){
+    g.background(glm::vec4(0.7f, 0.7f, 0.4f, 1.0f));
+
+    g.fill(glm::vec4(0.4f, 0.7f, 0.7f, 1.0f));
+    //g.rect(x - halfX/2.0f, y - halfY/2.0f, halfX, halfY);
+
+    g.rect( 0,
+            0,
+            width/2,
+            height);
+
+    g.fill(glm::vec4(0.7f, 0.4f, 0.7f, 1.0f));
+    //g.rect(x - halfX/2.0f, y - halfY/2.0f, halfX, halfY);
+
+    g.rect( 0,
+            0,
+            width,
+            height/3);
+
+    float taille = width/20.0f;
+    g.fill(glm::vec4(0, 0, 0, 1.0f));
+    g.textSize(taille);
+    g.text("        Pour un plateau petit\n              aller en haut\n\n\n   Choisissez la taille du plateau : \n\n\n   pour un plateau moyen \n   aller a gauche\n\n                 pour un grand plateau  \n                        aller a droite", 0, height/5.0f);
 }
 
 void App::keyPressed(int key){
@@ -108,16 +191,80 @@ bool App::tempoMain(piksel::Graphics& g){
 }
 
 void App::draw(piksel::Graphics& g) {    
-    if(State == 1){
+    if(State == FORME){
+        drawFormeChoice(g);
+        if (input == UP){
+            State = SIZE;
+            input = DOWN;
+            sizeGame = newPos(5,5);
+        }
+        if (input == LEFT){
+            State = SIZE;  
+            input = DOWN; 
+            sizeGame = newPos(10,5);
+        }     
+        if (input == RIGHT){
+            State = SIZE;
+            input = DOWN;
+            sizeGame = newPos(5,10);
+        }
+        return;
+    }
+    if(State == SIZE){
+        drawSizeChoice(g);
+        if (input == UP){
+            State = PLAYIN;
+            init();
+        }
+        if (input == LEFT){
+            State = PLAYIN;   
+            sizeGame.x+=5;
+            sizeGame.y+=5;     
+            init();
+        }
+        if (input == RIGHT){
+            State = PLAYIN;
+            sizeGame.x+=10;
+            sizeGame.y+=10;
+            init();
+        }
+        return;
+    }
+    if(State == SIZEX){/*
+        drawSizeXChoice(g);
+        if (input == UP)
+        if (input == RIGHT)
+            State = PLAYIN;        
+        if (input == DOWN)*/
+        return;
+    }
+    if(State == SIZEY){/*
+        drawSizeXChoice(g);
+        if (input == UP)
+        if (input == RIGHT)
+            State = PLAYIN;        
+        if (input == DOWN)*/
+        return;
+    }
+    if(State == PLAYIN){
         std::chrono::steady_clock::time_point timestamp = std::chrono::steady_clock::now();
         int tmp = (std::chrono::duration_cast<std::chrono::milliseconds>(timestamp-time0)).count();
         if((int)(tmp/(FPS*1000)) > timer){
-            //t<< (int)(tmp/(FPS*1000)) <<std::endl;
             timer = (int)(tmp/(FPS*1000));
             if (!tempoMain(g))
-                endGame();
+                death();
         }
-        //t<< tmp/(FPS*1000)*FPS <<" <"<< (int)(tmp/(FPS*1000))*FPS <<std::endl;
         drawGame(g,(tmp/(FPS*1000)*FPS - (int)(tmp/(FPS*1000))*FPS)/FPS) ;
+        return;
+    }
+    if(State == END){
+        if (input == LEFT)
+            endGame();
+        if (input == RIGHT){
+            State = FORME;
+            input = DOWN;
+        }else
+            drawEndGame(g);
+        return;
     }
 }

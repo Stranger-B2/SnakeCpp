@@ -95,3 +95,9 @@ void menuChoice(Position& sizeGame, int sizeSnake){
         }
     }
 }
+
+bool endChoice(int score){
+    std::cout << "Score : " << score << std::endl;
+    std::string replay = question("souhaitez-vous rejouer\no pour oui, n pour non ",{"o", "n"});
+    return (replay == "o");
+}

@@ -52,6 +52,7 @@ bool moveSnake(Snake& snake, Position sizeGame, std::vector<Position>& apples){
             if(next == apples[i]){
                 apples.erase(apples.begin()+i);
                 spawn_food(snake.body, sizeGame, apples);
+                snake.score++;
             }else{
                 snake.body.pop_back();
             }

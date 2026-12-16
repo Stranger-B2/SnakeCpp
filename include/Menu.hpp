@@ -12,3 +12,5 @@ std::string question(std::string phrase, std::vector<std::string> list);
 int questionInt(std::string phrase, int min, int sizeSnake);
 
 void menuChoice(Position& sizeGame, int sizeSnake);
+
+bool endChoice(int score);
