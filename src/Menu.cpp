@@ -94,4 +94,11 @@ void menuChoice(Position& sizeGame, int& apples, int sizeSnake){
                 break;
         }
     }
+    //apples = questionInt("combien de pommes voulez-vous?\n(une partie normale contient 1 pommes, si trop de pommes sont demandé, le maximum sera mis à la place)\n", 0);
+}
+
+bool endChoice(int score){
+    std::cout << "Score : " << score << std::endl;
+    std::string replay = question("souhaitez-vous rejouer\no pour oui, n pour non ",{"o", "n"});
+    return (replay == "o");
 }

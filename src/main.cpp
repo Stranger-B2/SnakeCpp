@@ -12,20 +12,9 @@
 
 #include <ctime>
 
-int main(){
-    std::srand(std::time(nullptr));
-    Position sizeGame = newPos(10,10);
-    int sizeSnake = 3;
-    int nbApples = 1;
 
-    menuChoice(sizeGame, nbApples, sizeSnake);
-
-    Snake s = initSnake(sizeGame, sizeSnake);
-    std::vector<Position> apples ={};
-    for(int i = 0; i < nbApples; i++)
-        spawn_food(s.body, sizeGame, apples);
-
-    terminal_ctrl::RawModeGuard raw_mode {};
+void game_terminal(Snake& s, std::vector<Position>& apples, Position& sizeGame){
+terminal_ctrl::RawModeGuard raw_mode {};
     showStart(); 
 
     bool running {true};
@@ -45,7 +34,27 @@ int main(){
     
         std::cout << "Appuyez sur Echap pour quitter\n";
     }
+    //emptyControl(input);
     showEnd();
+}
+
+int main(){
+    std::srand(std::time(nullptr));
+    Position sizeGame = newPos(10,10);
+    int sizeSnake = 3;
+    int nbApples = 1;
+
+    menuChoice(sizeGame, nbApples, sizeSnake);
+
+    Snake s = initSnake(sizeGame, sizeSnake);
+    std::vector<Position> apples ={};
+    for(int i = 0; i < nbApples; i++)
+        spawn_food(s.body, sizeGame, apples);
+
+    game_terminal(s, apples, sizeGame);
+
+    if (endChoice(s.score))
+        main();
     return 0;
 }
 //g++ -Wall -Wextra -std=c++20 programme.cpp -o programme
