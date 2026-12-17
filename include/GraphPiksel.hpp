@@ -18,8 +18,6 @@
 enum GameMode{
     FORME,
     SIZE,
-    SIZEX,
-    SIZEY,
     PLAYIN,
     END
 };
