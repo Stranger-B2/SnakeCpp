@@ -208,22 +208,6 @@ void App::draw(piksel::Graphics& g) {
         }
         return;
     }
-    if(State == SIZEX){/*
-        drawSizeXChoice(g);
-        if (input == UP)
-        if (input == RIGHT)
-            State = PLAYIN;        
-        if (input == DOWN)*/
-        return;
-    }
-    if(State == SIZEY){/*
-        drawSizeXChoice(g);
-        if (input == UP)
-        if (input == RIGHT)
-            State = PLAYIN;        
-        if (input == DOWN)*/
-        return;
-    }
     if(State == PLAYIN){
         std::chrono::steady_clock::time_point timestamp = std::chrono::steady_clock::now();
         int tmp = (std::chrono::duration_cast<std::chrono::milliseconds>(timestamp-time0)).count();
