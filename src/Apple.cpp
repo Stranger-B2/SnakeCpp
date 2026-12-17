@@ -10,7 +10,6 @@ void spawn_food(std::vector<Position> occupied, Position sizeGame, std::vector<P
     while(failed){
         pos = {std::rand() % sizeGame.x, std::rand() % sizeGame.y};
         failed = false;
-        //std::cout << pos.x << " " << pos.y<<std::endl;
         for(int i =0; i < occupied.size() /*+3*/; i++){
             if(pos == occupied[i]){
                 failed = true;

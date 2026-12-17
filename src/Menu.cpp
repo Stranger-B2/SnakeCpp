@@ -22,7 +22,7 @@ std::string question(std::string phrase, std::vector<std::string> list){
     return x;
 }
 
-int questionInt(std::string phrase, int min){//probleme plateau 5 5
+int questionInt(std::string phrase, int min){
     int x = min+1;
     do{
         if(std::cin.fail() || x <= min){

@@ -30,7 +30,8 @@ bool checkBody(std::vector<Position> body, Position pos){
     return true;
 }
 
-bool moveSnake(Snake& snake, Position sizeGame, std::vector<Position>& apples){
+//calcule la prochaine tete
+Position nextHead(Snake snake){
     Position next = snake.body[0];
     switch (snake.direction){
         case LEFT:
@@ -45,7 +46,11 @@ bool moveSnake(Snake& snake, Position sizeGame, std::vector<Position>& apples){
         default:
             next.y -=1;
     }
+    return next;
+}
 
+bool moveSnake(Snake& snake, Position sizeGame, std::vector<Position>& apples){
+    Position next = nextHead(snake);
     if (checkWall(next, sizeGame) && checkBody(snake.body, next)){
         snake.body.insert(snake.body.begin(),next);
         for(int i = 0; i < apples.size(); i++){
@@ -65,8 +70,5 @@ bool moveSnake(Snake& snake, Position sizeGame, std::vector<Position>& apples){
 void direcChange(Snake& s, Direction direc){
     if (s.direction%2 == direc %2)
         return;
-    //std::cout << direc << std::endl;
     s.direction = direc;
 }
-
-//checker les  focntions fixe limite board et utiliser .hpp pour position

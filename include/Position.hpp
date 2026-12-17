@@ -11,9 +11,5 @@ struct Position{
     bool operator==(Position b) {return (x == b.x && y == b.y);}
 };
 
-struct Grille{
-    const int x;
-    const int y;
-};
-
+//renvoie une nouvelle position (x,y)
 Position newPos(int x, int y);

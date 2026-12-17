@@ -13,7 +13,6 @@ void endGame(){
 void App::death(){
     State = END;
     input = DOWN;
-    //std::exit(0);
 }
 
 void App::init(){
@@ -31,22 +30,15 @@ void App::windowsizes(float& x0, float& y0, float& size){
     }else{        
         size = height/(sizeGame.y *1.0f);
     }
-    
     x0 = (width /2.0f) - sizeGame.x*size/2.0f;
     y0 = (height/2.0f) - sizeGame.y*size/2.0f;
 }
 
 void App::drawWall(piksel::Graphics& g){
-    //float x = width/2;
-    //float y = height/2;
-    //float halfX = sizeGame.x*(width * 4 / 6.0f);
-    //float halfY = sizeGame.y*(height * 4 / 6.0f);
     float x0;   float y0;   float size;
     windowsizes( x0, y0, size);
 
     g.fill(glm::vec4(0.5f, 0.9f, 0.5f, 1.0f));
-    //g.rect(x - halfX/2.0f, y - halfY/2.0f, halfX, halfY);
-
     g.rect( x0,
             y0,
             sizeGame.x*size,
@@ -67,9 +59,8 @@ void App::drawApple(piksel::Graphics& g){
 }
 
 void App::drawSnakePart(piksel::Graphics& g, int x0, int y0, Snake s, int size, int i, float animation){
-    //t << s.body[i].x * animation  << " << " << s.body[i].y * animation  << std::endl;
-    g.ellipse(  /*x0 + size/2.0f + size * s.body[i].x,  */x0 + size/2.0f + size * (s.body[i].x + (s.body[i+1].x - s.body[i].x) * (1.0-animation)), 
-                /*y0 + size/2.0f + size * s.body[i].y,  */y0 + size/2.0f + size * (s.body[i].y + (s.body[i+1].y - s.body[i].y) * (1.0-animation)),
+    g.ellipse(  x0 + size/2.0f + size * (s.body[i].x + (s.body[i+1].x - s.body[i].x) * (1.0-animation)), 
+                y0 + size/2.0f + size * (s.body[i].y + (s.body[i+1].y - s.body[i].y) * (1.0-animation)),
                 (size-i>0)?size-i:1,
                 (size-i>0)?size-i:1);
 }
@@ -90,7 +81,6 @@ void App::drawSnake(piksel::Graphics& g, float animation){
 
 void App::drawGame(piksel::Graphics& g, float animation) {
     g.background(glm::vec4(0.5f, 0.5f, 0.9f, 1.0f));
-    //g.rect(50, 50, 100, 100);
     drawWall(g);
     drawApple(g);
     drawSnake(g, animation);
@@ -100,8 +90,6 @@ void App::drawEndGame(piksel::Graphics& g){
     g.background(glm::vec4(0.4f, 0.4f, 0.7f, 1.0f));
 
     g.fill(glm::vec4(0.7f, 0.4f, 0.4f, 1.0f));
-    //g.rect(x - halfX/2.0f, y - halfY/2.0f, halfX, halfY);
-
     g.rect( 0,
             0,
             width/2,
@@ -118,16 +106,12 @@ void App::drawFormeChoice(piksel::Graphics& g){
     g.background(glm::vec4(0.4f, 0.4f, 0.7f, 1.0f));
 
     g.fill(glm::vec4(0.7f, 0.4f, 0.4f, 1.0f));
-    //g.rect(x - halfX/2.0f, y - halfY/2.0f, halfX, halfY);
-
     g.rect( 0,
             0,
             width/2,
             height);
 
     g.fill(glm::vec4(0.4f, 0.7f, 0.4f, 1.0f));
-    //g.rect(x - halfX/2.0f, y - halfY/2.0f, halfX, halfY);
-
     g.rect( 0,
             0,
             width,
@@ -143,16 +127,12 @@ void App::drawSizeChoice(piksel::Graphics& g){
     g.background(glm::vec4(0.7f, 0.7f, 0.4f, 1.0f));
 
     g.fill(glm::vec4(0.4f, 0.7f, 0.7f, 1.0f));
-    //g.rect(x - halfX/2.0f, y - halfY/2.0f, halfX, halfY);
-
     g.rect( 0,
             0,
             width/2,
             height);
 
     g.fill(glm::vec4(0.7f, 0.4f, 0.7f, 1.0f));
-    //g.rect(x - halfX/2.0f, y - halfY/2.0f, halfX, halfY);
-
     g.rect( 0,
             0,
             width,
@@ -165,7 +145,6 @@ void App::drawSizeChoice(piksel::Graphics& g){
 }
 
 void App::keyPressed(int key){
-   // t << key <<std::endl;
     if (key == 256) {
         endGame();
     }
@@ -184,7 +163,6 @@ void App::keyPressed(int key){
 }
 
 bool App::tempoMain(piksel::Graphics& g){    
-     // Simule une frame avec une pause: ajustez la durée pour changer la vitesse du jeu
     direcChange(s, input);
     PastTail = s.body.back();
     return moveSnake(s, sizeGame, apples);

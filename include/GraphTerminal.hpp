@@ -3,7 +3,6 @@
 #include <iostream>
 #include <vector>
 #include <array>
-//#include <cstdlib>
 #include "Position.hpp"
 #include "Snake.hpp"
 
@@ -16,6 +15,7 @@ enum typeCase{
     BIGSNAKE
 };
 
+//affiche le jeu dans le terminal
 void drawTerminal(Position size,  std::vector<Position> snakePos, std::vector<Position> apples);
 
 // Retire le curseur et met en place le visuel du jeu
